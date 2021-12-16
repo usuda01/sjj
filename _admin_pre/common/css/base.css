@@ -1,0 +1,353 @@
+@charset "UTF-8";
+
+
+/* ----- リンク定義 ----- */
+
+a:link{color: #4394c3;}
+a:visited{color: #4394c3;}
+a:active{color: #4394c3;}
+a:hover{text-decoration: none;}
+
+/* ----- タグ定義 ----- */
+body {
+	background-color: #ffffff;
+	font-family: "メイリオ", Meiryo, "ＭＳ Ｐゴシック", "MS P Gothic", sans-serif;
+	color: #333333;
+	margin: 0px;
+	padding: 0px;
+}
+
+body.login {
+	background-color: #eeeeee;
+}
+
+input,
+textarea,
+select {
+	font-family: "メイリオ", Meiryo, "ＭＳ Ｐゴシック", "MS P Gothic", sans-serif;
+	vertical-align: middle;
+}
+
+p, li, dt, dd {
+	font-size: 80%;
+	line-height: 150%;
+}
+
+p, form, ul, ol, li, dl, dt, dd, td, th, h1, h2, h3, h4 {
+	margin: 0px;
+	padding: 0px;
+}
+
+ul {
+	list-style-type: none;
+}
+
+label,
+input[type="button"],
+input[type="submit"],
+input[type="checkbox"],
+input[type="radio"],
+select {
+	cursor: pointer;
+}
+
+input {
+	color: #555555;
+}
+
+img {
+	border: none;
+}
+
+/* ----- 全体 ----- */
+
+.clear {
+	clear: both;
+	margin: 0px;
+	padding: 0px;
+}
+
+.clearfix:after {
+	content: "";
+	display: block;
+	clear: both;
+}
+
+.fl {
+	float: left;
+}
+
+.fr {
+	float: right;
+}
+
+.allt {
+	text-align: left;
+}
+
+.alct {
+	text-align: center;
+}
+
+.alrt {
+	text-align: right;
+}
+
+.nmlTxt {
+	font-weight: normal;
+}
+
+div.wakuYel {
+	background-color: #FCF9E9;
+	border: 1px solid #EBE0A5;
+	padding: 10px 16px;
+}
+
+div.wakuBlu {
+	background-color: #EBF4FA;
+	border: 1px solid #C4DFF3;
+	padding: 10px;
+}
+
+div.wakuRed {
+	background-color: #FFF1F1;
+	border: 1px solid #F3BBBB;
+	padding: 10px;
+}
+
+
+/* ===== ----- 上メニュー ----- ===== */
+
+.headMenu {
+	width: 92%;
+	margin: 30px auto 40px auto;
+}
+
+.subMenu {
+	width: 92%;
+	margin: 0px auto 0px auto;
+	padding-top: 30px;
+}
+
+.subMenu li {
+	float: left;
+	margin: 0px 6px;
+}
+
+.subMenu li:after {
+	content: "｜";
+	padding-left: 12px;
+}
+
+.subMenu li.logo:after,
+.subMenu li:last-child:after {
+	content: "";
+	padding-left: 0px;
+}
+
+.subMenu li.logo {
+	width: 228px;
+	padding-right: 30px;	
+}
+
+.headMenu li {
+	float: left;
+	width: 18%;
+	text-align: center;
+	margin: 0px 1%;
+}
+
+.headMenu li a {
+	background-color: #dddddd;
+	display: block;
+	color: #333333;
+	text-decoration: none;
+	padding: 5px 10px;
+	border: 1px solid #cccccc;
+}
+
+.headMenu li a:hover,
+.headMenu li a.menuAct {
+	background-color: #ffffff;
+}
+
+.headMenu li.large {
+	width: 20%;
+}
+
+.headMenu li.large a {
+	background-color: #666666;
+	color: #ffffff;
+	padding: 10px 10px;
+	border: 1px solid #999999;
+}
+
+.headMenu li.large a:hover,
+.headMenu li.large a.menuAct {
+	background-color: #ffffff;
+	color: #333333;
+	border: 1px solid #cccccc;
+}
+
+/* ===== ----- メイン ----- ===== */
+
+#mainArea {
+	width: 90%;
+	margin: 0px auto 0px auto;
+}
+
+#mainArea h1 {
+	font-size: 140%;
+	font-weight: normal;
+	color: #000000;
+	margin-bottom: 10px;
+	padding-left: 10px;
+	border-left: 5px solid #8a7e53;
+}
+
+.okBtn {
+	background-color: #4394c3;
+	text-decoration: none;
+	padding: 8px 20px;
+	border: 1px solid #74bae3;
+}
+
+a.okBtn,
+input.okBtn {
+	color: #ffffff;
+}
+
+.noBtn {
+	background-color: #dddddd;
+	text-decoration: none;
+	padding: 8px 20px;
+	border: 1px solid #cccccc;
+}
+
+a.noBtn {
+	color: #333333;
+}
+
+.btnArea,
+.btnArea {
+	text-align: center;
+	padding: 10px 0px 10px 0px;
+}
+
+.btnWide .okBtn,
+.btnWide .noBtn {
+	padding: 8px 80px;
+}
+
+/* ----- フローティングウィンドウ ----- */
+#reserveArea {
+	position: absolute;
+	background-color: rgba(0, 0, 0, 0.5);
+	z-index: 9999;
+	width: 100%;
+	height: 100%;
+}
+
+#reserveArea .midSize {
+	font-size: 100%;
+}
+
+.canArea {
+	display: block;
+	width: 100%;
+	height: 100%;
+}
+
+#reserveWin {
+	background-color: rgba(255, 255, 255, 0.9);
+	width: 600px;
+	margin: 230px auto 0px auto;
+	padding: 30px;
+
+}
+
+/* ===== ----- フッター ----- ===== */
+
+#footArea {
+	width: 90%;
+	text-align: center;
+	margin: 30px auto 30px auto;
+	padding-top: 15px;
+	border-top: 1px solid #cccccc;
+}
+
+
+/* ----- 文字装飾 ----- */
+
+.smlTxt {
+	font-size: 85%;
+}
+
+.smlerTxt {
+	font-size: 80%;
+}
+
+.smlestTxt {
+	font-size: 75%;
+}
+
+.bigTxt {
+	font-size: 115%;
+}
+
+.biggerTxt {
+	font-size: 120%;
+}
+
+.biggestTxt {
+	font-size: 125%;
+	line-height: 160%;
+}
+
+.colRed {
+	color: #cc0000;
+}
+
+.colBlue {
+	color: #4BAAE6;
+}
+
+.colBlue2 {
+	color: #2244aa;
+}
+
+.colOra {
+	color: #ea5e09;
+}
+
+.colPink {
+	color: #FF8888;
+}
+
+.errBox {
+	background-color: #FDE9E9;
+}
+
+.errTxt {
+	font-weight: bold;
+	color: #cc0000;
+	padding-top: 3px;
+}
+
+/* ----- リンク ----- */
+
+.link01 {
+	background: url(../img/cate_link.gif) no-repeat 0px center;
+	padding: 0px 0px 1px 15px;
+}
+
+.linkPdf {
+	background: url(../img/ico_pdf.gif) no-repeat 0px center;
+	padding: 0px 0px 1px 18px;
+}
+
+/* ----- 印刷用 ----- */
+
+@media print{
+	body { zoom:1; }
+}

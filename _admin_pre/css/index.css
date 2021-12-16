@@ -1,0 +1,331 @@
+@charset "UTF-8";
+
+
+/* ===== ----- メインエリア ----- ===== */
+
+/* ----- ログイン ----- */
+
+.loginLogo {
+	text-align: center;
+	padding: 100px 0px 30px 0px;
+}
+
+.loginArea {
+	background-color: #ffffff;
+	width: 270px;
+	margin: 0px auto;
+	padding: 30px 30px 25px 30px;
+	border: 1px solid #dddddd;
+}
+
+.loginArea dl dd {
+	padding-bottom: 18px;
+}
+
+.loginArea dl .txtBox {
+	width: 250px;
+	height: 25px;
+	font-size: 140%;
+	ime-mode: disabled;
+	padding: 4px 5px;
+	border: 1px solid #bbbbbb;
+}
+
+.loginBtnArea {
+	text-align: right;
+	margin-right: 8px;
+}
+
+.loginTopArea {
+	width: 330px;
+	margin: 15px auto;
+}
+
+.formBtn {
+	background-color: #666666;
+	color: #ffffff;
+	margin-top: 10px;
+	padding: 5px 20px;
+	border-style: none;
+	border: 1px solod #cccccc;
+	cursor: pointer;
+}
+
+
+/* ----- リスト ----- */
+
+.termsTb {
+	width: 100%;
+	margin-bottom: 25px;
+	border:1px solid #999999;
+	border-collapse: collapse;
+}
+
+.termsTb th,
+.termsTb td {
+	font-size: 80%;
+	line-height: 150%;
+	padding: 8px 10px;
+	border:1px solid #cccccc;
+}
+
+.termsTb th {
+	background-color: #eeeeee;
+	width: 30%;
+}
+
+.termsTb td {
+	width: 70%;
+}
+
+.listTb,
+.detailTb {
+	width: 100%;
+	border:1px solid #999999;
+	border-collapse: collapse;
+}
+
+.listTb tr:nth-child(odd) {
+	background-color: #f6f6f6;
+}
+
+.listTb th,
+.listTb td,
+.detailTb th,
+.detailTb td {
+	font-size: 80%;
+	line-height: 150%;
+	text-align: center;
+	padding: 5px 10px;
+	border:1px solid #cccccc;
+}
+
+.listTb th.alLt,
+.listTb td.alLt {
+	text-align: left;
+}
+
+.listTb th,
+.detailTb th {
+	background-color: #eeeeee;
+
+}
+
+.detailTb th,
+.detailTb td {
+	text-align: left;
+	padding: 10px 10px;
+}
+
+.listTb td.name {
+	text-align: left;
+}
+
+.allBatch {
+	padding: 4px 0px;
+}
+
+.checkLt li {
+	float: left;
+	font-size: 110%;
+	padding-right: 10px;
+}
+
+.mouseMove {
+	cursor: move;
+}
+
+.listTb th.celOrd {
+	width: 6%;
+}
+
+.listTb th.celUrl {
+	width: 5%;
+}
+
+.listTb th.celMana,
+.listTb th.celStat {
+	width: 7%;
+}
+
+.listTb th.celName {
+	width: 18%;
+}
+
+.listTb th.celTel {
+	width: 12%;
+}
+
+.listTb th.celAdd {
+	width: 30%;
+}
+
+/* ----- ページング -----*/
+
+.pager{
+	text-align: center;
+	padding: 35px 0px;
+}
+a.page-numbers,
+.pager .current{
+	background: rgba(0,0,0,0.02);
+	line-height: 240%;
+	border: solid 1px rgba(0,0,0,0.1);
+	border-radius: 5px;
+	padding: 5px 8px;
+	margin: 0 2px;
+}
+.pager .current{
+	background-color: #4394c3;
+	font-weight: bold;
+	color: #fff;
+}
+
+/* ----- 詳細 ----- */
+
+.detailLt {
+	float: left;
+	width: 48%;
+}
+
+.detailRt {
+	float: right;
+	width: 48%;
+}
+
+.detailLt h2,
+.detailRt h2 {
+	background-color: #999999;
+	font-size: 80%;
+	color: #ffffff;
+	margin: 20px 0px 10px 0px;
+	padding: 2px 11px;
+}
+
+.detailTb .txtBox,
+.detailTb textarea,
+.detailTb select {
+	width: 80%;
+}
+
+.detailTb .txtBox {
+	height: 20px;
+}
+
+.detailTb .txtareaBox {
+	height: 97px;
+	font-family: "メイリオ", Meiryo, "ＭＳ Ｐゴシック", "MS P Gothic", sans-serif;
+	font-size: 100%;
+	line-height: 150%;
+	color: #666;
+}
+
+.phAreaLt {
+	float: left;
+	width: 48%;
+	padding-top: 10px;
+}
+
+.phAreaRt {
+	float: right;
+	width: 48%;
+	padding-top: 10px;
+}
+
+.phAreaLt .ph,
+.phAreaRt .ph {
+	padding-bottom: 5px;
+}
+
+.phAreaLt .fileBtn,
+.phAreaRt .fileBtn {
+	width: 100%;
+}
+
+.orderLi {
+	font-size: 90%;
+	padding-bottom: 5px;
+}
+
+.orderLi dt {
+	float: left;
+}
+
+.orderLi dt {
+	background-color: #eeeeee;
+	width: 10%;
+	font-weight: bold;
+	text-align: center;
+	margin-right: 30px;
+	padding: 3px;
+	border:1px solid #cccccc;
+}
+
+.orderLi dd {
+	float: right;
+}
+
+.orderLi dd input {
+	font-size: 90%;
+}
+
+.listUl {
+	display: table;
+	width: 100%;
+	border-top: 1px solid #ccc;
+	border-left: 1px solid #ccc;
+	border-collapse: collapse;
+}
+
+.listUl.ttl {
+	font-weight: bold;
+}
+
+.listUl li {
+	display: table-cell;
+	width: 5%;
+	font-size: 80%;
+	line-height: 150%;
+	text-align: center;
+	padding: 5px 10px;
+	border-top: 1px solid #ccc;
+	border-right: 1px solid #ccc;
+}
+
+.listUl:nth-child(odd) {
+	background-color: #f6f6f6;
+}
+
+.listUl:last-child {
+	border-bottom: 1px solid #ccc;
+}
+
+.listUl li.alLt,
+.listUl li.alLt {
+	text-align: left;
+}
+
+.listUl li.celOrd {
+	width: 6%;
+}
+
+.listUl li.celUrl {
+	width: 5%;
+}
+
+.listUl li.celMana,
+.listUl li.celStat {
+	width: 7%;
+}
+
+.listUl li.celName {
+	width: 18%;
+}
+
+.listUl li.celTel {
+	width: 12%;
+}
+
+.listUl li.celAdd {
+	width: 30%;
+}
