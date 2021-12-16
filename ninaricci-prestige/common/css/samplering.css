@@ -1,0 +1,722 @@
+@charset "UTF-8";
+
+:root {
+    --m30: 30px;
+    --m64: 64px;
+    --m10: 10px;
+    --bor: #e5e5e5;
+    --t: #666;
+}
+
+h2 {
+    font-family: "EB Garamond", "游明朝", YuMincho, "ヒラギノ明朝 ProN W3",
+        "Hiragino Mincho ProN", "Sawarabi Mincho", "HG明朝E", "ＭＳ Ｐ明朝",
+        "ＭＳ 明朝", serif;
+    font-weight: normal;
+    font-size: 120%;
+    line-height: 160%;
+    padding-bottom: 30px;
+}
+
+h3 {
+    font-weight: normal;
+    font-size: 100%;
+    line-height: 140%;
+    padding-bottom: 10px;
+    color: #444444;
+}
+
+.step_title > h2 {
+    text-align: center;
+}
+
+.top_text {
+    margin-bottom: var(--m30);
+}
+
+.top_wrap {
+    margin-bottom: var(--m64);
+}
+
+.top_img img {
+    width: 100%;
+    height: 100%;
+}
+
+.top_img img.pc {
+    display: none;
+}
+
+.step_box {
+    margin-bottom: var(--m30);
+    position: relative;
+}
+
+.step_box.last {
+    margin-bottom: var(--m64);
+}
+
+.en {
+    font-family: "EB Garamond", "游明朝", YuMincho, "ヒラギノ明朝 ProN W3",
+        "Hiragino Mincho ProN", "Sawarabi Mincho", "HG明朝E", "ＭＳ Ｐ明朝",
+        "ＭＳ 明朝", serif;
+    font-weight: normal;
+    text-align: center;
+    background: #666;
+    font-size: 90%;
+    color: #fff;
+    padding: 4px 12px;
+    display: inline-block;
+    z-index: 1;
+    position: relative;
+}
+
+.step_label {
+    position: relative;
+    margin-bottom: var(--m10);
+}
+
+.step_label::after {
+    content: "";
+    width: 100%;
+    height: 1px;
+    background: var(--bor);
+    position: absolute;
+    top: 50%;
+    left: 0;
+}
+
+.step_box_p p:nth-child(n + 2) {
+    margin-top: var(--m10);
+}
+
+.triangle {
+    width: 0;
+    height: 0;
+    border-style: solid;
+    border-width: 20.8px 12px 0 12px;
+    border-color: #666666 transparent transparent transparent;
+    margin: 30px auto 0;
+}
+
+.ringsize {
+    margin-bottom: var(--m64);
+}
+
+.ringsize_img {
+    margin-bottom: var(--m10);
+}
+
+.ringsize_img img {
+    width: 100%;
+    height: 100%;
+}
+
+.ringsize_title {
+    text-align: center;
+    margin-bottom: var(--m10);
+}
+
+.ringsize_title > h2 {
+    padding-bottom: 0;
+}
+
+.caution {
+    background-color: #f4f4f4;
+    margin: 0 calc(50% - 50vw) var(--m64);
+    width: 100vw;
+    padding-top: var(--m30);
+    padding-bottom: var(--m64);
+}
+
+.form_top_label > .container > .otherItem,
+.caution > .container > .otherItem {
+    background-color: transparent;
+    padding-bottom: 0;
+}
+
+.caution_title {
+    text-align: center;
+    position: relative;
+}
+
+.caution_wrap {
+    margin-bottom: var(--m30);
+}
+
+.caution_wrap.last {
+    margin-bottom: 0;
+}
+
+.caution_wrap ul li {
+    padding-left: 20px;
+    position: relative;
+}
+.caution_wrap ul {
+    position: relative;
+}
+
+.caution_h h3 {
+    font-size: 100%;
+}
+
+.caution_h::before {
+    content: "";
+    width: 14px;
+    height: 14px;
+    display: block;
+    background: var(--t);
+    position: absolute;
+    top: 4px;
+    left: 0;
+}
+
+.caution_item::before {
+    content: "＊";
+    display: block;
+    position: absolute;
+    top: 4px;
+    left: 0;
+    line-height: 1;
+}
+
+.caution_item:nth-child(n + 2) {
+    margin-top: var(--m10);
+}
+
+.form_top_h2 {
+    text-align: center;
+}
+
+.form_top_label {
+    margin: 0 calc(50% - 50vw);
+    width: 100vw;
+    background: #f2f2f2;
+    margin-bottom: var(--m30);
+}
+
+.form_top_h3 {
+    font-size: 90%;
+    padding: 14px 0;
+    letter-spacing: -0.1px;
+}
+
+.form_top_inner p:nth-child(n + 2) {
+    margin-top: var(--m10);
+}
+
+.form_top_inner {
+    margin-bottom: var(--m30);
+}
+
+.form_top_label.select {
+    background: #444444;
+}
+
+.form_top_h3.select {
+    text-align: center;
+    color: #ffffff;
+}
+
+/* 指輪の選択 ーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー*/
+.search {
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: var(--m30);
+}
+
+.search_item {
+    width: 30%;
+    cursor: pointer;
+    text-align: center;
+    border: 1px solid var(--bor);
+    box-sizing: border-box;
+    padding: 6px 0;
+}
+.search_item.is-active {
+    border: 2px solid var(--t);
+}
+.is-hide {
+    display: none;
+}
+
+/* 指輪の選択ーーーーーーーーーーーーーーーーーーーーーーーーーーーーー */
+
+li.list_item:after {
+    content: "";
+    display: block;
+    padding-top: 100%;
+    pointer-events: none;
+}
+
+/* .size_wrap {
+    display: none;
+} */
+
+.size_wrap.is_show {
+    display: block;
+}
+
+.list_item .horizontal-item {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+}
+
+.ring_ck:after {
+    content: "";
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    display: block;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(
+        0deg,
+        rgba(30, 30, 30, 0.1),
+        rgba(220, 220, 220, 0.1)
+    );
+}
+
+.list_item .horizontal-item label {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+}
+
+.list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    width: 100%;
+    margin-bottom: var(--m30);
+}
+
+ul.list::after {
+    width: 46%;
+    content: "";
+    display: block;
+}
+ul.list::before {
+    width: 46%;
+    content: "";
+    display: block;
+    order: 1;
+}
+
+.list_item {
+    position: relative;
+}
+
+.list_box {
+    width: 46%;
+    margin-bottom: var(--m30);
+}
+
+.list_wrap {
+    width: 100%;
+}
+
+/* .mw_wp_form .list_item_size .horizontal-item + .horizontal-item {
+    display: block;
+    width: 100%;
+    margin-left: 0;
+} */
+
+.list_item_size .vertical-item label {
+    display: block;
+    width: 100%;
+    text-align: center;
+    padding: 16px 0;
+}
+
+.list_item label {
+    pointer-events: none;
+}
+
+/* .list_item_size .horizontal-item label {
+    display: block;
+    width: 100%;
+    text-align: center;
+    margin: 16px 0;
+} */
+
+.list_item_tl {
+    position: absolute;
+    width: 100%;
+    text-align: center;
+    bottom: 0;
+    pointer-events: none;
+}
+
+.list_item span.horizontal-item {
+    font-size: 0;
+}
+
+/* 見やすいように一時的に */
+
+.list_item span.horizontal-item input {
+    display: none;
+}
+
+/* 貸し出しの選択　ーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー */
+
+.rent_wrap {
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    margin-bottom: var(--m64);
+}
+
+.rent_wrap > .mwform-radio-field {
+    width: 100%;
+    margin-left: 0 !important;
+}
+
+.rent_wrap > .mwform-radio-field:nth-child(n + 2) {
+    margin-top: var(--m10);
+}
+
+.rent_wrap > .mwform-radio-field > label {
+    display: block;
+    text-align: center;
+    padding: 10px;
+    border: 1px solid var(--bor);
+}
+
+.rent_wrap > .mwform-radio-field > label.ck {
+    border: 1px solid #fa8ea3;
+}
+
+/* .rent_wrap > .mwform-radio-field > label input {
+    display: none;
+} */
+
+/* ラジオボタンの文字を消す */
+span.comwform-checkbox-field input + span {
+    font-size: 0;
+}
+
+/* 確認・完了ページのみ使用 */
+p.confirm {
+    color: #ff0000;
+    text-align: center;
+    margin-bottom: var(--m10);
+}
+
+p.samplering-thanks {
+    margin-bottom: var(--m10);
+}
+
+.topback > a {
+    background-color: #444;
+    line-height: 110%;
+    padding: 12px 14px;
+    border: 1px solid #d9d9d9;
+    cursor: pointer;
+    color: #ffffff;
+    display: inline-block;
+    text-decoration: none;
+}
+.topback {
+    text-align: center;
+}
+
+/* 確認ページにのみ適用するcss */
+.mw_wp_form_confirm .list_item:before,
+.mw_wp_form_confirm .list_item:after {
+    content: none;
+}
+
+/* .mw_wp_form_confirm .list_item_tl {
+    display: none;
+} */
+
+.list_item_tl {
+    display: none;
+}
+
+.mw_wp_form_confirm .list {
+    display: block;
+}
+
+.mw_wp_form_confirm .size_wrap {
+    display: block;
+}
+
+.mw_wp_form_confirm .list_box {
+    width: 100%;
+    text-align: center;
+}
+
+/* 画像の設定------------------------------------------------------- */
+
+li.list_item:before {
+    content: "";
+    display: inline-block;
+    width: 100%;
+    height: 100%;
+    background-size: cover;
+    vertical-align: middle;
+    position: absolute;
+    top: 0;
+    left: 0;
+    pointer-events: none;
+}
+
+#en01:before {
+    background-image: url(//www.sjj.co.jp/ninaricci-prestige_test/img/samplering/en01.jpg);
+}
+#en02:before {
+    background-image: url(//www.sjj.co.jp/ninaricci-prestige_test/img/samplering/en02.jpg);
+}
+#en03:before {
+    background-image: url(//www.sjj.co.jp/ninaricci-prestige_test/img/samplering/en03.jpg);
+}
+#en04:before {
+    background-image: url(//www.sjj.co.jp/ninaricci-prestige_test/img/samplering/en04.jpg);
+}
+#en05:before {
+    background-image: url(//www.sjj.co.jp/ninaricci-prestige_test/img/samplering/en05.jpg);
+}
+#en06:before {
+    background-image: url(//www.sjj.co.jp/ninaricci-prestige_test/img/samplering/en06.jpg);
+}
+#en07:before {
+    background-image: url(//www.sjj.co.jp/ninaricci-prestige_test/img/samplering/en07.jpg);
+}
+
+/* 結婚指輪------------------------------------------------------------------ */
+#mari01:before {
+    background-image: url(//www.sjj.co.jp/ninaricci-prestige_test/img/samplering/mari01.jpg);
+}
+#mari02:before {
+    background-image: url(//www.sjj.co.jp/ninaricci-prestige_test/img/samplering/mari02.jpg);
+}
+#mari03:before {
+    background-image: url(//www.sjj.co.jp/ninaricci-prestige_test/img/samplering/mari03.jpg);
+}
+#mari04:before {
+    background-image: url(//www.sjj.co.jp/ninaricci-prestige_test/img/samplering/mari04.jpg);
+}
+#mari05:before {
+    background-image: url(//www.sjj.co.jp/ninaricci-prestige_test/img/samplering/mari05.jpg);
+}
+#mari06:before {
+    background-image: url(//www.sjj.co.jp/ninaricci-prestige_test/img/samplering/mari06.jpg);
+}
+#mari07:before {
+    background-image: url(//www.sjj.co.jp/ninaricci-prestige_test/img/samplering/mari07.jpg);
+}
+#mari08:before {
+    background-image: url(//www.sjj.co.jp/ninaricci-prestige_test/img/samplering/mari08.jpg);
+}
+#mari09:before {
+    background-image: url(//www.sjj.co.jp/ninaricci-prestige_test/img/samplering/mari09.jpg);
+}
+#mari10:before {
+    background-image: url(//www.sjj.co.jp/ninaricci-prestige_test/img/samplering/mari10.jpg);
+}
+#mari11:before {
+    background-image: url(//www.sjj.co.jp/ninaricci-prestige_test/img/samplering/mari11.jpg);
+}
+#mari12:before {
+    background-image: url(//www.sjj.co.jp/ninaricci-prestige_test/img/samplering/mari12.jpg);
+}
+#mari13:before {
+    background-image: url(//www.sjj.co.jp/ninaricci-prestige_test/img/samplering/mari13.jpg);
+}
+#mari14:before {
+    background-image: url(//www.sjj.co.jp/ninaricci-prestige_test/img/samplering/mari14.jpg);
+}
+#mari15:before {
+    background-image: url(//www.sjj.co.jp/ninaricci-prestige_test/img/samplering/mari15.jpg);
+}
+#mari16:before {
+    background-image: url(//www.sjj.co.jp/ninaricci-prestige_test/img/samplering/mari16.jpg);
+}
+#mari17:before {
+    background-image: url(//www.sjj.co.jp/ninaricci-prestige_test/img/samplering/mari17.jpg);
+}
+#mari18:before {
+    background-image: url(//www.sjj.co.jp/ninaricci-prestige_test/img/samplering/mari18.jpg);
+}
+#mari19:before {
+    background-image: url(//www.sjj.co.jp/ninaricci-prestige_test/img/samplering/mari19.jpg);
+}
+
+.error_text {
+    text-align: center;
+    padding: 2px 10px;
+    font-size: 93%;
+    color: #b70000;
+    display: none;
+    margin: 0 10%;
+    cursor: pointer;
+}
+
+.error_text.is-show{
+    display: block;
+}
+
+.error_text p {
+    background-color: #ffdddd;
+    margin: var(--m30) 0 0;
+}
+
+.error_text p span{
+    text-decoration: underline;
+}
+
+@media screen and (min-width: 1080px) {
+    .top_wrap {
+        display: flex;
+        width: 100%;
+        flex-direction: column-reverse;
+    }
+
+    .top_wrap.thanks {
+        display: block;
+        width: 100%;
+        max-width: 640px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .pc_tac {
+        text-align: center;
+    }
+
+    .top_text {
+        margin-bottom: 0;
+        margin-top: var(--m30);
+    }
+
+    .top_img {
+        width: 100%;
+    }
+
+    .top_img img.pc {
+        display: block;
+    }
+    .top_img img.sp {
+        display: none;
+    }
+
+    .step_wrap {
+        max-width: 640px;
+        margin: 0 auto;
+    }
+
+    .caution_pc_wrap {
+        max-width: 640px;
+        margin: 0 auto;
+    }
+
+    .form_top_h3 {
+        text-align: center;
+    }
+
+    .form_top_inner {
+        max-width: 640px;
+        margin: 0 auto var(--m30);
+    }
+
+    .form_top_label.select {
+        background: #444444;
+        margin: 0 0 30px;
+        width: 100%;
+    }
+
+    .search {
+        max-width: 640px;
+        margin: 0 auto var(--m30);
+    }
+
+    .rent_wrap {
+        max-width: 640px;
+        margin: 0 auto var(--m64);
+        justify-content: space-around;
+    }
+
+    .rent_wrap > .mwform-radio-field {
+        width: 45%;
+    }
+
+    .rent_wrap > .mwform-radio-field:nth-child(n + 2) {
+        margin-top: 0;
+    }
+
+    li.list_item {
+        width: 100%;
+    }
+
+    ul.list::before {
+        width: 23%;
+        order: 1;
+    }
+
+    ul.list::after {
+        width: 23%;
+    }
+
+    li.list_box {
+        width: 23%;
+    }
+
+    .br_pc {
+        display: none;
+    }
+
+    .list_item_tl {
+        bottom: 10px;
+    }
+
+    .ringsize {
+        max-width: 640px;
+    }
+
+    .error_text {
+        width: 100%;
+        max-width: 1180px;
+        margin: 0 auto;
+    }
+
+    .error_text p {
+        margin: var(--m30) 120px 0;
+    }
+}
+
+@media screen and (min-width: 768px) {
+    .ringsize {
+        margin: 0 auto;
+        width: 100%;
+        display: flex;
+        align-items: flex-start;
+        justify-content: space-between;
+        margin-bottom: var(--m64);
+    }
+    .ringsize_img {
+        width: 50%;
+        margin-bottom: 0;
+    }
+    .ringsize_wrap {
+        width: 50%;
+        padding-left: 16px;
+    }
+
+    .ringsize_h2 {
+        text-align: left;
+    }
+    .error_text p span br{
+       display: none;
+    }
+}

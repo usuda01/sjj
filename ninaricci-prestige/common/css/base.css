@@ -1,0 +1,365 @@
+@charset "UTF-8";
+@import url(//fonts.googleapis.com/earlyaccess/notosansjapanese.css);
+@import url(//fonts.googleapis.com/css?family=Lato|Lusitana);
+
+/* ----- WEBフォント定義 ----- */
+
+@font-face {
+    font-family: "theano_didotregular";
+    src: url("../fonts/TheanoDidot-Regular-webfont.eot");
+    src: url("../fonts/TheanoDidot-Regular-webfont.eot?#iefix")
+            format("embedded-opentype"),
+        url("../fonts/TheanoDidot-Regular-webfont.woff") format("woff"),
+        url("../fonts/TheanoDidot-Regular-webfont.ttf") format("truetype"),
+        url("../fonts/TheanoDidot-Regular-webfont.svg#theano_didotregular")
+            format("svg");
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: "icomoon";
+    src: url("../fonts/icomoon.eot?1ibxwg");
+    src: url("../fonts/icomoon.eot?1ibxwg#iefix") format("embedded-opentype"),
+        url("../fonts/icomoon.ttf?1ibxwg") format("truetype"),
+        url("../fonts/icomoon.woff?1ibxwg") format("woff"),
+        url("../fonts/icomoon.svg?1ibxwg#icomoon") format("svg");
+    font-weight: normal;
+    font-style: normal;
+}
+
+[class^="icon-"],
+[class*=" icon-"] {
+    /* use !important to prevent issues with browser extensions that change fonts */
+    font-family: "icomoon" !important;
+    speak: none;
+    font-style: normal;
+    font-weight: normal;
+    font-variant: normal;
+    text-transform: none;
+    line-height: 1;
+
+    /* Better Font Rendering =========== */
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+.icon-search:before {
+    content: "\e900";
+}
+.icon-find:before {
+    content: "\e900";
+}
+.icon-lookup:before {
+    content: "\e900";
+}
+.icon-magnifier:before {
+    content: "\e900";
+}
+.icon-price-tag:before {
+    content: "\e935";
+}
+.icon-facebook:before {
+    content: "\ea90";
+}
+.icon-instagram:before {
+    content: "\ea92";
+}
+.icon-twitter:before {
+    content: "\ea96";
+}
+
+/* ----- リンク定義 ----- */
+
+a:link {
+    color: #0099cc;
+}
+a:visited {
+    color: #cb77cb;
+}
+a:active {
+    color: #cb77cb;
+}
+a:hover {
+    text-decoration: none;
+}
+
+/* ----- タグ定義 ----- */
+
+body {
+    font-family: "Century Gothic", "Noto Sans Japanese", "ヒラギノ角ゴ Pro W3",
+        "Hiragino Kaku Gothic Pro", "メイリオ", Meiryo, "ＭＳ Ｐゴシック",
+        "MS P Gothic", sans-serif;
+    color: #666;
+    letter-spacing: 1px;
+    margin: 0px;
+    padding: 0px;
+    -webkit-text-size-adjust: 100%;
+  -moz-text-size-adjust: 100%;
+  -ms-text-size-adjust: 100%;
+  text-size-adjust: 100%
+}
+
+p,
+li,
+dt,
+dd {
+    font-size: 90%;
+    line-height: 170%;
+}
+
+p,
+form,
+ul,
+ol,
+li,
+dl,
+dt,
+dd,
+td,
+th,
+h1,
+h2,
+h3,
+h4 {
+    margin: 0px;
+    padding: 0px;
+}
+
+ul {
+    list-style-type: none;
+}
+
+label {
+    cursor: pointer;
+}
+
+input {
+    color: #555555;
+}
+
+img {
+    border: none;
+}
+
+/* ----- 全体 ----- */
+
+.clear {
+    width: 0px;
+    height: 0px;
+    clear: both;
+    margin: 0px;
+    padding: 0px;
+}
+
+.clearfix:after {
+    content: "";
+    display: block;
+    clear: both;
+    height: 0px;
+    margin: 0px;
+    padding: 0px;
+}
+
+.sizeFull {
+    width: 100%;
+}
+
+.fl {
+    float: left;
+}
+
+.fr {
+    float: right;
+}
+
+.allt {
+    text-align: left;
+}
+
+.alct {
+    text-align: center;
+}
+
+.alrt {
+    text-align: right;
+}
+
+.nmlTxt {
+    font-weight: normal;
+}
+
+div.wakuYel {
+    background-color: #fcf9e9;
+    border: 1px solid #ebe0a5;
+    padding: 10px 16px;
+}
+
+div.wakuBlu {
+    background-color: #ebf4fa;
+    border: 1px solid #c4dff3;
+    padding: 10px;
+}
+
+div.wakuRed {
+    background-color: #fff1f1;
+    border: 1px solid #f3bbbb;
+    padding: 10px;
+}
+
+div.wakuGre {
+    background-color: #f1f9df;
+    border: 1px solid #cedeaa;
+    padding: 10px;
+}
+
+/* ----- 文字装飾 ----- */
+
+.smlTxt {
+    font-size: 80%;
+}
+
+.smlerTxt {
+    font-size: 75%;
+}
+
+.smlestTxt {
+    font-size: 70%;
+}
+
+.bigTxt {
+    font-size: 115%;
+}
+
+.biggerTxt {
+    font-size: 120%;
+}
+
+.biggestTxt {
+    font-size: 125%;
+}
+
+.colGra {
+    color: #888888;
+}
+
+.colRed {
+    color: #cc0000;
+}
+
+.colBlue {
+    color: #4baae6;
+}
+
+.colBlue2 {
+    color: #2244aa;
+}
+
+.colOra {
+    color: #e68614;
+}
+
+.colGree {
+    color: #71af10;
+}
+
+/* ----- リンク ----- */
+
+.link01 {
+    background: url(../img/ico_link01.png) no-repeat 0px 4px;
+    padding: 0px 0px 0px 18px;
+}
+
+.link02 {
+    background: url(../img/ico_link02.png) no-repeat 0px 4px;
+    padding: 0px 0px 0px 18px;
+}
+
+#pageTop {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+}
+
+#pageTop a {
+    background: linear-gradient(
+        -45deg,
+        rgba(130, 130, 130, 0.4) 0%,
+        rgba(130, 130, 130, 0.4) 50%,
+        rgba(110, 110, 110, 0.4) 50%,
+        rgba(110, 110, 110, 0.4) 100%
+    );
+    display: block;
+    z-index: 999;
+    width: 36px;
+    height: 32px;
+    color: #fff;
+    font-weight: bold;
+    text-decoration: none;
+    text-align: center;
+    padding: 4px 0 0 0px;
+    border: 1px solid #aaa;
+    -webkit-transition: all 0.4s;
+    -moz-transition: all 0.4s;
+    transition: all 0.4s;
+}
+
+#pageTop a:hover {
+    background: linear-gradient(
+        -45deg,
+        rgba(140, 140, 140, 0.6) 0%,
+        rgba(140, 140, 140, 0.6) 50%,
+        rgba(120, 120, 120, 0.6) 50%,
+        rgba(120, 120, 120, 0.6) 100%
+    );
+    border: 1px solid #999;
+}
+
+/* ----- パン屑 ----- */
+
+.breadList {
+    max-width: 1180px;
+    white-space: nowrap;
+    margin: 35px auto 0px auto;
+    padding: 5px 0px 0px 0px;
+    border-top: 1px solid #c3c3c3;
+}
+
+.breadList li {
+    float: left;
+    font-size: 70%;
+    white-space: nowrap;
+}
+
+.breadList li:after {
+    content: "＞";
+    font-size: 10px;
+    padding: 0px 10px;
+}
+
+.breadList li:last-child:after {
+    content: " ";
+    padding: 0px;
+}
+
+.breadList li a {
+    text-decoration: none;
+    color: #666;
+}
+
+.breadList li a:hover {
+    color: #aaa;
+}
+
+/* ----- 印刷用 ----- */
+
+@media print {
+    body {
+        zoom: 1;
+    }
+}
+
+
+
+
+
