@@ -1,0 +1,67 @@
+<?php get_header(); ?>
+
+<!-- ===== main start ===== -->
+<div class="mainArea clearfix grayBg">
+
+
+
+<?php if ( have_posts() ) : ?>
+
+
+
+<?php
+
+//カテゴリ名取得
+$cat = get_category($cat);
+if ($cat->parent) {
+	$parent = get_category($cat->parent);
+	$parentName = esc_attr($parent->cat_name);
+	$nowName = $cat->name;
+
+	$parentId = $parent->term_id;
+	$parentUrl = get_category_link($parentId);
+}
+?>
+
+
+<!-- title start -->
+<h1 class="listTtl"><?php single_term_title(); ?></h1>
+
+
+
+
+<!-- itemLi start -->
+<ul class="itemLi clearfix">
+
+	<?php while ( have_posts() ) : the_post(); ?>
+
+	<?php get_template_part( 'content', 'list' ); ?>
+
+	<?php endwhile; ?>
+</ul>
+<!-- itemLi end -->
+
+
+<?php endif; // end have_posts ?>
+
+
+
+<!-- pager start -->
+<?php get_template_part( 'content', 'pager' ); ?>
+<!-- pager end -->
+
+
+
+<!-- パン屑 start -->
+<ul class="breadList clearfix">
+<?php $cat = get_queried_object(); ?>
+<li><a href="<?= home_url(); ?>">HOME</a>&nbsp;&gt;&nbsp;<?php single_term_title(); ?></li>
+</ul>
+<!-- パン屑 end -->
+
+
+</div>
+<!-- ===== main end ===== -->
+
+
+<?php get_footer(); ?>
