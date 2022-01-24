@@ -63,6 +63,12 @@ if ($cat->parent) {
 	</div>
 </div>
 
+<div class="sample__link">
+	<div class="sample__link--inner">
+		<span class="link__text">本リングのサンプルもお貸出ししております。</span><a href="https://www.sjj.co.jp/ninaricci-prestige/samplering/">詳しくはこちら</a>
+	</div>
+</div>
+
 
 <p class="taxTxt"><?= get_option('meta-price-val'); ?></p>
 

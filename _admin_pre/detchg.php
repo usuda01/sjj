@@ -42,7 +42,7 @@ if($_POST['id'] == ""){
 	}
 
 
-	mysqli_query($con ,"INSERT INTO " . $db1 . "(ordernum, manage, shopname, zip, pref, city, citykana, address1, address2, tel, jewelry, wedding, engagement, url, viewstatus, note1, note2, note3, spare1, spare2, spare3, spare4, spare5, spare6, spare7, spare8, spare9, spare10, spare11, spare12, spare13, spare14, spare15) VALUES(" .
+	mysqli_query($con ,"INSERT INTO " . $db1 . "(ordernum, manage, shopname, zip, pref, city, citykana, address1, address2, tel, jewelry, wedding, engagement, url, reserve_url, viewstatus, note1, note2, note3, spare1, spare2, spare3, spare4, spare5, spare6, spare7, spare8, spare9, spare10, spare11, spare12, spare13, spare14, spare15) VALUES(" .
 	 $ordernum . "," .
 	 "'" . htmlspecialchars($_POST['manage']) . "'," .
 	 "'" . $shopname . "'," .
@@ -57,6 +57,7 @@ if($_POST['id'] == ""){
 	 cnv_num($_POST['wedding']) . "," .
 	 cnv_num($_POST['engagement']) . "," .
 	 "'" . htmlspecialchars($_POST['url']) . "'," .
+	 "'" . htmlspecialchars($_POST['reserve_url']) . "'," .
 	 cnv_num($_POST['viewstatus']) . "," .
 	 "'" . htmlspecialchars($_POST['note1']) . "'," .
 	 "'" . htmlspecialchars($_POST['note2']) . "'," .
@@ -95,6 +96,7 @@ if($_POST['id'] == ""){
 	 'wedding=' .  cnv_num($_POST['wedding']) . ',' .
 	 'engagement=' .  cnv_num($_POST['engagement']) . ',' .
 	 'url="' .  htmlspecialchars($_POST['url']) . '",' .
+	 'reserve_url="' .  htmlspecialchars($_POST['reserve_url']) . '",' .
 	 'viewstatus=' .  cnv_num($_POST['viewstatus']) . ',' .
 	 'note1="' .  htmlspecialchars($_POST['note1']) . '",' .
 	 'note2="' .  htmlspecialchars($_POST['note2']) . '",' .

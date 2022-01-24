@@ -361,6 +361,7 @@ if($pageNum < ceil($shopNum / $viewVal)){
 <th class="celAdd">住所</th>
 <th class="celTel">電話番号</th>
 <th class="celUrl">URL</th>
+<th class="celReserveUrl">来店予約URL</th>
 <th class="celStat">ST</th>
 </tr>
 
@@ -388,6 +389,7 @@ if($db_array['shopname'] == ""){
 <td class="alLt"><?= $db_array['pref'] ?><?= $db_array['address1'] ?><?= $db_array['address2'] ?></td>
 <td class="alLt"><?= $db_array['tel'] ?></td>
 <td><?php if($db_array['url'] != ""){ ?><a href="<?= $db_array['url'] ?>" target="_blank">W</a><?php } ?></td>
+<td><?php if($db_array['reserve_url'] != ""){ ?><a href="<?= $db_array['reserve_url'] ?>" target="_blank">link</a><?php } ?></td>
 <td><a href="listchg.php?id=<?= $db_array['id'] ?>&mode=open"><?= $open_view[$db_array['viewstatus']] ?></a></td>
 </tr>
 

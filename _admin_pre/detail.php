@@ -244,6 +244,9 @@ function delConfirm(){
 <th>電話番号</th>
 <td><input type="text" class="txtBox" name="tel" value="<?= $db_array2['tel'] ?>" /></td>
 </tr>
+<th>来店予約URL</th>
+<td><input type="text" class="txtBox" name="reserve_url" value="<?= $db_array2['reserve_url'] ?>" /></td>
+</tr>
 </table>
 </div><!-- end detailLt -->
 

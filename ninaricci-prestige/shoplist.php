@@ -67,20 +67,25 @@ while ($db_array = mysqli_fetch_array($result, MYSQLI_ASSOC)) {
 
 <?php if ($db_array['viewstatus'] == 1): ?>
 
-<a href="shopdetail.php?shopid=<?= $db_array['id']; ?>#detail" class="shopItem">
-<p class="detailTxt">詳細を見る</p>
+<div class="shopItem">
 <dl>
 <dt><img src="<?= $db_array['note1']; ?>" alt="<?= $db_array['shopname']; ?>"></dt>
 <dd>
-<h3><?= $db_array['shopname']; ?></h3>
+<h3><a href="shopdetail.php?shopid=<?= $db_array['id']; ?>#detail"><?= $db_array['shopname']; ?></a></h3>
 <p>
 住所: <?= $db_array['pref']; ?> <?= $db_array['address1']; ?> <?= $db_array['address2']; ?><br>
 営業時間: <?= $db_array['citykana']; ?><br>
 TEL：<?= $db_array['tel']; ?><br>
 </p>
+    <div class="linkWrapper">
+        <?php if ($db_array['reserve_url']): ?>
+            <div class="reserveTxt"><a href="<?= $db_array['reserve_url']; ?>" target="_blank">来店予約する</a></div>
+        <?php endif; ?>
+        <div class="detailTxt"><a href="shopdetail.php?shopid=<?= $db_array['id']; ?>#detail">店舗詳細</a></div>
+    </div>
 </dd>
 </dl>
-</a>
+</div>
 
 <?php endif; ?>
 
@@ -111,14 +116,14 @@ mysqli_close($con);
 <script>
 $(function(){
 	var headerHight = 100; //ヘッダの高さ
-  $('.areaLi a').click(function(){
-    var speed = 500;
-    var href= $(this).attr("href");
-    var target = $(href == "#" || href == "" ? 'html' : href);
-    var position = target.offset().top-headerHight; //ヘッダの高さ分位置をずらす
-    $("html, body").animate({scrollTop:position}, speed, "swing");
-    return false;
-  });
+    $('.areaLi a').click(function(){
+        var speed = 500;
+        var href= $(this).attr("href");
+        var target = $(href == "#" || href == "" ? 'html' : href);
+        var position = target.offset().top-headerHight; //ヘッダの高さ分位置をずらす
+        $("html, body").animate({scrollTop:position}, speed, "swing");
+        return false;
+    });
 });
 </script>
 

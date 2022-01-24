@@ -939,20 +939,6 @@ p.listTtl.detail span {
 	transition: all 0.4s;
 }
 
-.shopItem:hover {
-	opacity: 0.6;
-}
-
-.shopItem .detailTxt {
-	position: absolute;
-	bottom: 0px;
-	right: 0px;
-	background-color: #b2b2b2;
-	font-size: 70%;
-	color: #fff;
-	padding: 1px 8px;
-}
-
 .shopItem dl {
 	display: table;
 	width: 100%;
@@ -980,6 +966,38 @@ p.listTtl.detail span {
 	box-sizing: border-box;
 }
 
+.shopItem dd .linkWrapper {
+	margin: 22px 5% 0 5%;
+}
+
+.shopItem dd .reserveTxt {
+}
+
+.shopItem dd .reserveTxt a {
+	display: block;
+	background-color: #ec94a4;
+	font-size: 90%;
+	color: #fff;
+	text-decoration: none;
+	padding: 8px 15px;
+	text-align: center;
+	margin-bottom: 19px;
+}
+
+.shopItem dd .detailTxt {
+	text-decoration: none;
+}
+
+.shopItem dd .detailTxt a {
+	display: block;
+	background-color: #b2b2b2;
+	font-size: 90%;
+	color: #fff;
+	text-decoration: none;
+	padding: 8px 15px;
+	text-align: center;
+}
+
 .shopDetail {
 	padding: 5%;
 	border: 1px solid #e6e6e6;
@@ -998,6 +1016,20 @@ p.listTtl.detail span {
 
 .shopDetail .data {
 	padding-bottom: 30px;	
+}
+
+.shopDetail .reserveUrl {
+	margin: 30px 5% 0 5%;
+}
+
+.shopDetail .reserveUrl a {
+	display: block;
+	background-color: #ec94a4;
+	font-size: 90%;
+	color: #fff;
+	text-decoration: none;
+	padding: 10px 15px;
+	text-align: center;
 }
 
 .shopDetail .shopMap {
@@ -1672,7 +1704,7 @@ a.page-numbers,
 
 .taxTxt {
 	text-align: center;
-	margin: -30px auto 20px auto;
+	margin: 0 auto 20px auto;
 }
 
 .detailArea .itemLi li h2 {
@@ -1988,7 +2020,7 @@ p.listTtl {
 	flex-wrap: wrap;
 	padding: 0 20px;
 	/* margin: 0 auto 130px; */
-	margin-bottom: 90px;
+	margin-bottom: 34px;
 }
 
 .shop__wrap,
@@ -1999,6 +2031,24 @@ p.listTtl {
 .shop__wrap{
 	margin-bottom: 40px;
 }
+
+.sample__link {
+	margin: 0 0 34px 0;
+	text-align: center;
+	color: #ec94a4;
+	font-size: 75%;
+}
+
+.sample__link .link__text {
+	display: block;
+}
+
+.sample__link a {
+	color: #ec94a4;
+	text-decoration: none;
+	border-bottom: 1px solid #ec94a4;
+}
+
 
 
 /* .areaLi li:nth-child(3n-2) {
@@ -2019,6 +2069,14 @@ p.listTtl {
 
 .shoplist h3 {
 	font-size: 90%;
+}
+
+.shoplist h3 a {
+	color: #000;
+}
+
+.shoplist h3 a:hover {
+	text-decoration: underline;
 }
 
 .shopItem  dl,

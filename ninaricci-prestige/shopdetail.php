@@ -72,6 +72,10 @@ TEL：<?= $db_array['tel'] ?><br>
 </p>
 <p><img src="<?= $db_array['note2'] ?>" alt="<?= $db_array['shopname'] ?>"></p>
 
+<?php if ($db_array['reserve_url']): ?>
+    <div class="reserveUrl"><a href="<?= $db_array['reserve_url'] ?>" target="_blank">来店予約する</a></div>
+<?php endif; ?>
+
 <div class="shopMap"><iframe src="<?= $db_array['note3'] ?>" width="100%" height="350" frameborder="0" style="border:0" allowfullscreen></iframe></div>
 
 </div>
