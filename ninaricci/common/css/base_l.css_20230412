@@ -1,0 +1,1874 @@
+@charset "UTF-8";
+
+
+/* ----- 全体 ----- */
+
+.container {
+	width: 100%;
+	max-width: 1180px;
+	margin: 0px auto;
+}
+
+.pcView {
+	visibility: visible;
+}
+
+.spView {
+	visibility: hidden;
+	height: 0;
+}
+
+.itemLi .bx-wrapper {
+	margin-bottom: 7px;
+}
+
+/* ===== ----- ヘッダー ----- ===== */
+
+.headArea {
+	position: fixed;
+	top: 0px;
+	left: 0px;
+	background-color: rgba(255,255,255,1.0);
+	width: 100%;
+	z-index: 10000;
+	padding-bottom: 2px; 
+	-webkit-transition: height 0.4s;
+	-moz-transition: height 0.4s;
+	transition: height 0.4s;
+}
+
+@media all and (-ms-high-contrast:none) {  
+	*::-ms-backdrop, .headArea {  
+		padding-bottom: 3px; 
+	}  
+}
+_::-webkit-full-page-media, _:future, :root .headArea {
+	padding-bottom: 3px; 
+}
+
+.headArea.shadow {
+	box-shadow: 0px 2px 2px 0px rgba(150,150,150,0.1);	
+}
+
+.headArea .headLogo {
+	position: absolute;
+	float: left;
+	width: 300px;
+	padding: 50px 0px 0px 30px;
+}
+
+.headArea .headLogo img {
+	width: 228px;
+	height: auto;
+}
+
+.headArea .headLogo p {
+	font-size: 60%;
+	padding-top: 8px;
+}
+
+.headArea .headLogo div {
+	padding: 4px 0px 3px 0px;
+}
+
+.headArea .snsArea {
+	float: right;
+	padding: 28px 30px 0px 0px;
+}
+
+.headArea .menuArea {
+	float: right;
+	width: 700px;
+	padding: 0px 20px 12px 0px;
+}
+
+.headArea .snsArea .toggle {
+	position: relative;
+	top: -1px;
+	width: 20px;
+	padding-left: 6px;
+	cursor: pointer;
+}
+
+.headArea .snsArea .toggle span {
+	position: relative;
+	display: block;
+	width: 100%;
+	padding-bottom: 5px;
+	border-bottom: 2px solid #999;
+	-webkit-transition: .35s ease-in-out;
+	-moz-transition: .35s ease-in-out;
+	transition: .35s ease-in-out;
+}
+
+.headArea .snsArea .toggle.active span:nth-child(1) {
+	left: -2px;
+	top: 6px;
+	-webkit-transform: rotate(-45deg);
+	-moz-transform: rotate(-45deg);
+	transform: rotate(-45deg);
+}
+
+.headArea .snsArea .toggle.active span:nth-child(2) {
+	left: 1px;
+	-webkit-transform: rotate(45deg);
+	-moz-transform: rotate(45deg);
+	transform: rotate(45deg);
+}
+
+.headArea .snsArea .toggle.active span:nth-child(3) {
+	opacity: 0;
+}
+
+.otherMenu {
+	position: fixed;
+	top: 0;
+	left: 0;
+	background-color: rgba(255,255,255,0.9);
+	width: 100%;
+	z-index: 9999;
+	text-align: center;
+	color: #000;
+	padding: 150px 0px 0px 0px;
+	transform: translateY(-100%);
+	transition: all 0.8s;  
+}
+
+.otherMenu li {
+	width: 100%;
+}
+
+.otherMenu li a {
+	display: block;
+	text-decoration: none;
+	color: #666;
+	padding: 15px;
+	border-bottom: 1px solid #eee;
+	-webkit-transition: all 0.4s;
+	-moz-transition: all 0.4s;
+	transition: all 0.4s;
+}
+
+.otherMenu li a:hover {
+	background-color: #fff;
+}
+
+.otherMenu.active {
+	transform: translateY(0%);
+}
+
+.otherMenu .gMenu {
+	display: none;
+}
+
+.headArea .menuArea {
+	clear: both;
+	padding-top: 42px;
+}
+
+.headArea .snsArea ul,
+.headArea .menuArea ul {
+	float: right;
+}
+
+.headArea .snsArea ul li,
+.headArea .menuArea ul li {
+	float: left;
+}
+
+.headArea .menuArea ul li {
+	font-family: 'Lato', 'Gill Sans Light', sans-serif;
+}
+
+.headArea .snsArea ul li a,
+.headArea .menuArea ul li a {
+	font-size: 75%;
+	text-decoration: none;
+	color: #666;
+	padding: 2px 10px;
+}
+
+.headArea .snsArea ul li a {
+	font-size: 100%;
+}
+
+.headArea .menuArea ul li a {
+	position: relative;
+	padding: 10px 10px;
+}
+
+.headArea .menuArea ul li a:after {
+	position: absolute;
+	bottom: -15px;
+	left: 25%;
+	content: '';
+	width: 50%;
+	height: 1px;
+	background-color: #fa8ea3;
+	opacity: 0;
+	transition: all 0.6s;
+}
+
+.headArea .menuArea ul li a:hover:after {
+	bottom: -2px;
+	opacity: 1.0;
+}
+
+.headArea .menuArea > ul > li.current-menu-item > a:after,
+.headArea .menuArea > ul > li.current-menu-parent > a:after,
+.headArea .menuArea > ul > li.current-post-ancestor > a:after,
+.headArea .menuArea > ul > li.current-category-ancestor > a:after,
+.headArea .menuArea > ul > li > a.menuAct:after {
+	position: absolute;
+	bottom: -11px;
+	left: 20%;
+	content: '';
+	width: 60%;
+	height: 3px;
+	background-color: #fa8ea3;
+	opacity: 1.0;
+	transition: all 0.6s;
+}
+
+@media screen and (-webkit-min-device-pixel-ratio:0) {
+
+.headArea .menuArea > ul > li.current-menu-item > a:after,
+.headArea .menuArea > ul > li.current-menu-parent > a:after,
+.headArea .menuArea > ul > li.current-post-ancestor > a:after,
+.headArea .menuArea > ul > li.current-category-ancestor > a:after,
+.headArea .menuArea > ul > li > a.menuAct:after {
+	bottom: -8px;
+}
+}
+
+_::-webkit-full-page-media, _:future, :root .headArea .menuArea > ul > li.current-menu-item > a:after,
+_::-webkit-full-page-media, _:future, :root .headArea .menuArea > ul > li.current-menu-parent > a:after,
+_::-webkit-full-page-media, _:future, :root .headArea .menuArea > ul > li.current-post-ancestor > a:after,
+_::-webkit-full-page-media, _:future, :root .headArea .menuArea > ul > li.current-category-ancestor > a:after,
+_::-webkit-full-page-media, _:future, :root .headArea .menuArea > ul > li > a.menuAct:after {
+	bottom: -11px;
+}
+
+
+.headArea .menuArea ul li {
+	position: relative;
+}
+
+.headArea .menuArea ul li a > span {
+	opacity: 0;
+	position: absolute;
+	top: 50%;
+	left: 50%;
+	font-family: 'Noto Sans Japanese', "ヒラギノ角ゴ Pro W3", "Hiragino Kaku Gothic Pro", "メイリオ", Meiryo, sans-serif;
+	white-space: nowrap;
+	-webkit-transform: translate(-50%,-50%);
+	-moz-transform: translate(-50%,-50%);
+	-ms-transform: translate(-50%,-50%);
+	-o-transform: translate(-50%,-50%);
+	transform: translate(-50%,-50%);
+	transition-duration: 0.4s;
+}
+
+.headArea .menuArea > ul > li > a:hover {
+	color: #fff;
+}
+
+.headArea .menuArea ul li a:hover > span {
+	opacity: 1;
+	color: #555;
+}
+
+
+.headArea .menuArea ul li ul {
+	z-index: 100;
+	position: absolute;
+	top: 40px;
+	left: -webkit-calc(-120px + 50%);
+	left: calc(-120px + 50%);
+	width: 240px;
+}
+
+.headArea .menuArea ul li ul li {
+	overflow: hidden;
+	height: 0;
+	float: none;
+	background-color: rgba(255,255,255,0.8);
+	text-align: center;
+	line-height: 100%;
+	border-left: 1px solid #eee;
+	border-right: 1px solid #eee;
+	transition: 0.4s;
+	opacity: 0;
+}
+
+.headArea .menuArea ul li:hover > ul > li {
+	overflow: visible;
+	height: 30px;
+	opacity: 1.0;
+}
+
+.headArea .menuArea ul li:hover > ul > li:first-child {
+	padding-top: 15px;
+	border-top: 1px solid #eee;
+}
+
+.headArea .menuArea ul li:hover > ul > li:last-child {
+	padding-bottom: 5px;
+	border-bottom: 1px solid #eee;
+}
+
+.headArea .menuArea ul li > ul > li.ttl a {
+	font-size: 85%;
+	font-family: 'Noto Sans Japanese', "ヒラギノ角ゴ Pro W3", "Hiragino Kaku Gothic Pro", "メイリオ", Meiryo, sans-serif;
+	color: #fa8ea3;
+}
+
+.headArea .menuArea ul li:hover > ul > li.ttl + li {
+	padding-top: 15px;
+}
+
+.headArea .menuArea ul li:hover > ul > li.ttl {
+	height: 14px;
+	padding-top: 13px;
+	padding-bottom: 10px;
+	border-top: 1px solid #eee;
+}
+
+.headArea .menuArea ul li ul li a:hover {
+	opacity: 0.5;
+}
+
+.headArea .menuArea ul li ul li a:hover:after {
+	opacity: 0;
+}
+
+
+/* ----- ヘッダー効果 ----- */
+
+.headArea.headAreaShrink {
+	background-color: rgba(255,255,255,0.7);
+	padding-bottom: 2px;
+	border-bottom: 1px solid #eee;
+	box-shadow: 0px 1px 0px 0px rgba(200,200,200,0.1);
+}
+
+@media all and (-ms-high-contrast:none) {  
+	*::-ms-backdrop, .headArea.headAreaShrink {  
+		padding-bottom: 3px; 
+	}  
+}
+_::-webkit-full-page-media, _:future, :root .headArea.headAreaShrink {
+	padding-bottom: 3px; 
+}
+
+.headArea.headAreaShrink .headLogo {
+	padding: 15px 0px 5px 30px;
+}
+
+.headArea.headAreaShrink .headLogo img {
+	width: 184px;
+	height: auto;
+}
+
+.headArea.headAreaShrink .headLogo div {
+	padding: 8px 0px 0px 0px;
+}
+
+.headArea.headAreaShrink .snsArea {
+	padding: 20px 30px 0px 0px;
+}
+
+.headArea.headAreaShrink .menuArea {
+	clear: none;
+	padding-top: 20px;
+}
+
+.headArea.headAreaShrink .headLogo p,
+.headArea.headAreaShrink .facebook,
+.headArea.headAreaShrink .twitter,
+.headArea.headAreaShrink .insta {
+	display: none;
+}
+
+.headArea .headLogo,
+.headArea .headLogo img,
+.headArea nav a,
+.headArea .snsArea,
+.headArea .menuArea {
+	-webkit-transition: all 0.4s;
+	-moz-transition: all 0.4s;
+	transition: all 0.4s;
+}
+
+.headOther.headOtherShrink .otherMenu {
+	padding: 90px 0px 0px 0px;
+}
+
+/* ===== ----- メインエリア ----- ===== */
+
+.mainArea {
+	padding-top: 132px;
+}
+
+/* ----- top ----- */
+/* .mainphArea { */
+/*  */
+/* } */
+
+.mainphArea img {
+	width: 100%;
+	height: auto;
+}
+
+.bxslider .slide {
+	position: relative;
+}
+
+.bxslider .slide a {
+	display: block;
+	color: #111;
+}
+
+.bxslider .slide .bxTxt {
+	position: absolute;
+	top: 50%;
+	left: 68px;
+	-webkit-transition: all 1.5s;
+	-moz-transition: all 1.5s;
+	transition: all 1.5s;
+	opacity: 0;
+}
+
+.bxslider .slide .bxTxt .txt {
+	font-size: 160%;
+	font-family: 'Lusitana', serif;
+	line-height:120%;
+	word-spacing: -2px;
+	padding-bottom: 10px;
+}
+
+.bxslider .slide .bxTxt .btn {
+	display: inline-block;
+	color: #888;
+	padding: 10px 40px;
+	border: 1px solid #ddd;
+	-webkit-transition: all 0.4s;
+	-moz-transition: all 0.4s;
+	transition: all 0.4s;
+}
+
+.bxslider .slide .bxTxt .btn:hover {
+	border: 1px solid #fa8ea3;
+}
+
+.newsArea {
+	position: relative;
+	width: 94%;
+	text-align: left;
+	padding: 22px 3%;
+	overflow: hidden;
+}
+
+.newsArea ul {
+	position: relative;
+	width: 100%;
+}
+
+.newsArea li {
+	display: none;
+	width: 100%;
+	font-size: 80%;
+	text-wrap: none;
+}
+
+.newitemArea {
+	display: table;
+	width: 100%;
+	background-color: #efefef;
+	padding: 60px 0px;
+}
+
+.newitemLt {
+	display: table-cell;
+	width: 60%;
+	vertical-align: middle;
+}
+
+.newitemRt {
+	display: table-cell;
+	width: 40%;
+	font-size: 90%;
+	vertical-align: middle;
+	padding-left: 5%;
+}
+
+.newitemLt img {
+	width: 100%;
+	height: auto;
+}
+
+.newitemRt h2 {
+	font-family: 'Lusitana', 'Didot LT std', serif;
+	font-size: 180%;
+	font-weight: normal;
+	color: #333;
+	padding-bottom: 20px;
+}
+
+.newitemRt p {
+	text-align: justify;
+	text-justify: distribute;
+}
+
+.newitemRt a.newItemBtn {
+	display: inline-block;
+	text-decoration: none;
+	color: #8faede;
+	margin-top: 28px;
+	padding: 15px 35px;
+	border: 1px solid #a8bfe4;
+	transition: all 0.3s;
+}
+
+.newitemRt a.newItemBtn:hover {
+	background-color: #99b8e1;
+	color: #fff;
+}
+
+.linkArea {
+	width: 100%;
+	background-color: #fff;
+	text-align: center;
+	padding: 110px 0px 100px 0px;
+}
+
+.linkArea .linkLi li {
+	float: left;
+	width: 31%;
+	font-size: 85%;
+	padding: 0px 1%;
+}
+
+.linkArea .linkImg a img {
+	width: 154px;
+	border: 2px solid #ddd;
+	border-radius: 50%;
+	-webkit-border-radius: 50%;
+	-moz-border-radius: 50%;
+	-webkit-transition: all 0.4s;
+	-moz-transition: all 0.4s;
+	transition: all 0.4s;
+}
+
+.linkArea .linkImg a:hover img {
+	opacity: 0.6;
+	filter: alpha(opacity=60);
+	-moz-opacity: 0.6;
+}
+
+.linkArea h2 {
+	font-size: 120%;
+	padding: 14px 0px 18px 0px;
+}
+
+.linkArea h2 a {
+	text-decoration: none;
+	color: #333;
+}
+
+/* ----- list ----- */
+
+h1.listTtl,
+p.listTtl {
+	max-width: 1180px;
+	font-family: 'Lusitana', 'Noto Sans Japanese', "ヒラギノ角ゴ Pro W3", "Hiragino Kaku Gothic Pro", "メイリオ", Meiryo, sans-serif;
+	font-size: 190%;
+	font-weight: normal;
+	text-align: center;
+	color: #666;
+	margin: 0px auto 20px auto;
+	padding: 40px 0px 2px 0px;
+	border-bottom: 1px solid #c3c3c3;
+}
+
+h1.listTtl a,
+p.listTtl a {
+	color: #666;
+	text-decoration: none;
+}
+
+p.listTtl {
+	line-height: 130%;
+	padding: 39px 0px 2px 0px;
+}
+
+h1.listTtl.detail,
+p.listTtl.detail {
+	position: relative;
+	font-size: 150%;
+	margin: 0px auto;
+	padding: 30px 0px 2px 0px;
+	border-bottom: none;
+}
+
+p.listTtl.detail {
+	padding: 30px 0px 16px 0px;
+}
+
+p.listTtl.detail span {
+	border-bottom: 1px solid #c3c3c3;
+}
+
+h1.listTtl.detail:before,
+p.listTtl.detail:before {
+	content: "▼";
+	position: absolute;
+	top: 2px;
+	left: 49.8%;
+	font-family: 'Noto Sans Japanese';
+	font-size: 35%;
+}
+
+p.listTtl.detail:before {
+	top: -8px;
+}
+
+.detailArea .nameJp,
+.mainArea .ptTtlArea.nameJp {
+	font-size: 70%;
+	text-align: center;
+}
+
+.itemLi {
+	max-width: 1220px;
+	margin: 0px auto;
+}
+
+.itemLi:first-of-type {
+	padding-top: 18px;
+}
+
+.itemLi.bridalTop,
+.itemLi.shoplist {
+	max-width: 900px;
+	margin: 0px auto;
+}
+
+.itemLi li {
+	position: relative;
+	float: left;
+	background-color: #fff;
+	width: 29.33333%;
+	text-align: center;
+	margin: 30px 2%;
+}
+
+.detailArea .itemLi li {
+	box-shadow: 0px 0px 4px 1px rgba(150,150,150,0.4);
+}
+
+
+.itemLi.bridalTop li,
+.itemLi.shoplist li {
+	width: 46%;
+	text-align: center;
+	margin: 30px 2%;
+}
+
+.itemLi li a {
+	display: block;
+	text-decoration: none;
+	color: #444;
+	padding: 0px 0px 40px 0px;
+	box-shadow: 0px 0px 4px 1px rgba(150,150,150,0.4);
+	-webkit-transition: all 0.4s;
+	-moz-transition: all 0.4s;
+	transition: all 0.4s;
+}
+
+.itemLi li a:hover {
+	box-shadow: 0px 0px 30px 1px rgba(150,150,150,0.3);
+}
+
+.similarLi li a:after,
+.itemLi li a:after {
+	content: "";
+	position: absolute;
+	top: 0px;
+	left: 0px;
+	z-index: 4999;
+	-webkit-transition: all 0.4s;
+	-moz-transition: all 0.4s;
+	transition: all 0.4s;
+}
+
+.similarLi li a:hover:after,
+.itemLi li a:hover:after {
+	z-index: 2;
+	content: "";
+	position: absolute;
+	top: 0px;
+	left: 0px;
+	display: block;
+	width: 100%;
+	height: 100%;
+	background-color: rgba(250,142,163,0.4);
+}
+
+.itemLi li a:after {
+	z-index: 2;
+}
+
+.itemLi li .ph,
+.similarLi li .ph {
+	overflow: hidden;
+	z-index: 1;
+}
+
+.itemLi li .ph img,
+.similarLi li .ph img {
+	z-index: 1;
+	-moz-transition: -moz-transform 0.8s ease-out;
+	-webkit-transition: -webkit-transform 0.8s ease-out;
+	-o-transition: -o-transform 0.8s ease-out;
+	-ms-transition: -ms-transform 0.8s ease-out;
+	transition: transform 0.8s ease-out;
+}
+
+/*
+.itemLi li a:hover img,
+.similarLi li a:hover img {
+	z-index: 1;
+	-webkit-transform: scale(1.1);
+	-moz-transform: scale(1.1);
+	-o-transform: scale(1.1);
+	-ms-transform: scale(1.1);
+	transform: scale(1.1);
+}
+*/
+
+.itemLi li .newTtl,
+.similarLi li .newTtl {
+	position: absolute;
+	top: 0px;
+	left: 0px;
+	z-index: 5000;
+	display: inline-block;
+/*	background-color: #f79195; */
+	font-size: 75%;
+	color: #555;
+/*	font-weight: bold; */
+/*	color: #fff; */
+	padding: 3px 8px 1px 8px;
+}
+
+.itemLi li .ph img,
+.slideItem .thumb-item img,
+.slideItem .thumb-item-nav img {
+	width: 100%;
+	height: auto;
+}
+
+.slideItem .thumb-item-nav img {
+	cursor: pointer;
+}
+
+.itemLi li h2 {
+	font-family: 'Lusitana', serif;
+	font-size: 110%;
+	font-weight: normal;
+	padding: 10px 0px 2px 0px;
+}
+
+.itemLi.bridalTop li h2 {
+	padding: 10px 0px 2px 0px;
+}
+
+.itemLi li .nameJp {
+	font-size: 70%;
+	color: #999;
+	padding: 0px 0px 50px 0px;
+}
+
+.itemLi.bridalTop li .nameJp {
+	font-size: 70%;
+	color: #999;
+	padding: 0px 0px 59px 0px;
+}
+
+.itemLi li a .detailBtn {
+	z-index: 3;
+	position: absolute;
+	left: 50%;
+	bottom: 30px;
+	-webkit-transform: translate(-50%, 0%);
+	-moz-transform: translate(-50%, 0%);
+	-ms-transform: translate(-50%, 0%);
+	-o-transform: translate(-50%, 0%);
+	transform: translate(-50%, 0%);
+	display: inline-block;
+	background-color: #fff;
+	font-size: 70%;
+	color: #888;
+	padding: 5px 10px;
+	border: 1px solid #fff;
+	box-shadow: 0px 0px 4px 1px rgba(150,150,150,0.4);
+}
+
+
+/* ----- detail ----- */
+
+.detailArea .itemLi li {
+	float: none;
+	width: 80%;
+	margin: 20px auto 60px auto;
+}
+
+.taxTxt {
+	width: 82%;
+	max-width: 990px;
+	font-size: 65%;
+	color: #666;
+	text-align: right;
+	margin: -40px auto 30px auto;
+}
+
+.detailArea .itemLi li h2 {
+	font-size: 200%;
+	font-weight: normal;
+	padding: 0px 0px 5px 0px;
+}
+
+.detailArea .itemLi li .capTxt {
+	font-size: 70%;
+	padding: 0px 0px 15px 0px;
+}
+
+.detailArea .itemLi li .detailTxt {
+	font-size: 80%;
+	font-family: 'Lato', 'Noto Sans Japanese', "ヒラギノ角ゴ Pro W3", "Hiragino Kaku Gothic Pro", "メイリオ", Meiryo, sans-serif;
+	padding: 0px 20px 30px 20px;
+}
+
+.detailArea .itemLi li .detailTxt.bigFt {
+	font-size: 90%;
+}
+
+.detailArea .itemLi li .detailTxt.alrt {
+	font-size: 70%;
+	padding: 0px 20px 20px 20px;
+}
+
+.slideItem {
+	padding-bottom: 30px;
+}
+
+.thumb-item-nav {
+	width: 80%;
+	margin: 0px auto;
+}
+
+.thumb-item-nav dd {
+	margin: 0px 5px;
+	border: 1px solid #ddd;
+}
+
+/* ----- 関連 ----- */
+
+.similarArea {
+	max-width: 1180px;
+	margin: 0px auto;
+	padding: 30px 0px 20px 0px;
+}
+
+.similarArea h2 {
+	font-family: 'Lato', 'Gill Sans Light', sans-serif;
+	font-size: 130%;
+	font-weight: normal;
+	text-align: center;
+	padding-bottom: 20px;
+}
+
+/* .similarLi { */
+/*  */
+/* } */
+
+.similarLi li {
+	position: relative;
+	float: left;
+	background-color: #fff;
+	width: 25%;
+	text-align: center;
+}
+
+.similarLi li a {
+	display: block;
+	text-decoration: none;
+	color: #444;
+	border: 1px solid #f4f4f4;
+}
+
+.similarLi li .newTtl {
+	font-size: 65%;
+	line-height: 150%;
+	padding: 1px 8px;
+}
+
+.similarLi li img {
+	width: 100%;
+	height: auto;
+}
+
+.similarLi li h3 {
+	font-family: 'Lusitana', serif;
+	font-size: 90%;
+	font-weight: normal;
+	letter-spacing: 0px;
+	padding: 10px 0px 20px 0px;
+}
+
+/* ----- SHOP LIST ----- */
+
+.itemLi.shoplist li a {
+	padding: 140px 0px 170px 0px;
+}
+
+.itemLi.shoplist li h2 {
+	font-family: 'Century Gothic', 'Noto Sans Japanese', "ヒラギノ角ゴ Pro W3", "Hiragino Kaku Gothic Pro", "メイリオ", Meiryo, "ＭＳ Ｐゴシック", "MS P Gothic", sans-serif;
+	font-size: 230%;
+	font-weight: normal;
+	color: #666;
+	padding: 10px 0px 25px 0px;
+}
+
+.itemLi li a .detailBtn {
+	bottom: 40px;
+}
+
+.shopLtArea {
+	text-align: center;
+	padding-bottom: 50px;
+}
+
+.shopLtArea select.listSel {
+	width: 36%;
+	margin: 0px 10px 20px 10px;
+	padding: 15px 10px;
+	border: 1px solid #999;
+}
+
+.shopLtArea select.listSel.jp {
+	width: 23%;
+}
+
+.shopLtArea .keyBox {
+	width: 72.5%;
+	height: 38px;
+	line-height: 100%;
+	vertical-align: middle;
+	padding: 5px 10px;
+	border: 1px solid #ccc;
+}
+
+.shopLtArea .smtBtn {
+	width: 40%;
+}
+
+.shopDataArea {
+	margin-top: 5px;
+	padding-top: 10px;
+	padding-bottom: 30px;
+	border-top: 1px solid #ddd;
+	border-bottom: 1px solid #ddd;
+}
+
+.shopData {
+	display: table;
+	width: 100%;
+	margin-top: 20px;
+}
+
+.shopData li {
+	display: table-cell;
+	width: 15%;
+	font-size: 140%;
+	font-family: 'Noto Sans Japanese';
+	text-align: center;
+	vertical-align: middle;
+}
+
+.shopData.ttl li {
+	font-size: 80%;
+}
+
+.shopData li.name {
+	width: 55%;
+	font-size: 85%;
+	text-align: left;
+}
+
+.shopData li.name .shopName {
+	font-size: 110%;
+	color: #111;
+}
+
+.shopData .shopNon {
+	background-color: #666;
+	width: 15px;
+	height: 1px;
+	border: none;
+}
+
+.shopData .shopMaru {
+	display: block;
+	background-color: #666;
+	width: 12px;
+	height: 12px;
+	margin: 0px auto;
+	border-radius: 50%;
+}
+
+.shopData .shopCateSp {
+	display: none;
+}
+
+/* ----- その他 ----- */
+
+.privacyLt {
+	margin-top: 20px;
+	padding-top: 30px;
+	border-top: 1px solid #ccc;
+}
+
+.privacyLt dt {
+	font-weight: bold;
+	color: #333;
+}
+
+.privacyLt dd {
+	padding-bottom: 30px;
+}
+
+.storyItem {
+	display: table;
+	padding-bottom: 70px;
+}
+
+.storyArea h2,
+.storyArea h3 {
+	font-family: 'Lusitana', "游明朝", YuMincho, "ヒラギノ明朝 ProN W3", "Hiragino Mincho ProN", "Sawarabi Mincho", "HG明朝E", "ＭＳ Ｐ明朝", "ＭＳ 明朝", serif;
+	font-weight: normal;
+	font-size: 200%;
+	color: #333;
+	text-align: center;
+}
+
+.storyArea h2 br,
+.storyArea h3 br {
+	display: none;
+}
+
+.storyTtl {
+	width: 80%;
+	font-size: 150%;
+	text-align: center;
+	letter-spacing: 5px;
+	margin: 10px auto 0px auto;
+	padding: 15px 0px 65px 0px;
+	border-top: 1px solid #ccc;
+}
+
+.storyPh {
+	display: table-cell;
+	width: 40%;
+	vertical-align: middle;
+}
+
+.storyTxt {
+	display: table-cell;
+	width: 60%;
+	vertical-align: middle;
+	padding-left: 10%;
+}
+
+.storyTxt p {
+	line-height: 190%;
+	text-align: justify;
+	text-justify: distribute;
+	letter-spacing: -1px;
+}
+
+.storyPh img {
+	width: 100%;
+	height: auto;
+}
+
+.storyArea h3 {
+	font-size: 100%;
+	padding-bottom: 20px;
+}
+
+.storyArea p {
+	font-family: "游明朝", YuMincho, "ヒラギノ明朝 ProN W3", "Hiragino Mincho ProN", "Sawarabi Mincho", "HG明朝E", "ＭＳ Ｐ明朝", "ＭＳ 明朝", serif;
+}
+
+.storyFasion {
+	padding-top: 40px;
+}
+
+/* ----- サイトマップ ----- */
+
+.home-item > a,
+.cat-item > a {
+	display: block;
+	width: 100%;
+	padding-bottom: 5px;
+	margin-bottom: 20px;
+	border-bottom: 1px solid #eee;
+}
+
+.cat-item > ul {
+	padding: 0px 0px 20px 20px;
+}
+
+.cat-item > ul:after {
+	content: "";
+	display: block;
+	clear: both;
+}
+
+.cat-item > ul > li {
+	float: left;
+	width: 50%;
+}
+
+.cat-item > ul > li > a {
+	display: block;
+	background: url(../img/ico_gray_arrow.png) no-repeat 0px 8px;
+	margin-bottom: 5px;
+	padding-left: 12px;
+}
+
+.cat-item > ul > li.cat-item-29,
+.cat-item > ul > li.cat-item-30 {
+	float: none;
+	width: 100%;
+}
+
+#sitemap_list > li.page_item {
+	display: block;
+	background: url(../img/ico_gray_arrow.png) no-repeat 0px 8px;
+	margin-bottom: 5px;
+	padding-left: 12px;
+}
+
+#sitemap_list a {
+	color: #666;
+	text-decoration: none;
+}
+
+#sitemap_list a:hover {
+	color: #fa8ea3;
+	text-decoration: underline;
+}
+
+/* ----- フォーム ----- */
+
+.otherItem {
+	background-color: #fff;
+	padding: 80px 120px 50px 120px;
+	box-shadow: 0px 0px 4px 1px rgba(150,150,150,0.4);
+}
+
+.formTb {
+	width: 100%;
+	border-bottom: 1px solid #d9d9d9;
+	border-collapse: collapse;
+	border-spacing: 0;
+}
+
+.formTb th,
+.formTb td {
+	font-size: 90%;
+	margin: 0px;
+	padding: 20px 0 20px 20px;
+	border-top: 1px solid #d9d9d9;
+	box-sizing: border-box;
+}
+
+.formTb th {
+	width: 30%;
+	text-align: left;
+	background-color: #f2f2f2;
+	padding: 20px 20px 20px 20px;
+	box-sizing: border-box;
+}
+
+.box1 {
+	width: 160px;
+	border: 1px solid #e0e0e0;
+	padding: 8px;
+}
+
+.box2 {
+	width: 80px;
+	border: 1px solid #e0e0e0;
+	padding: 8px;
+}
+
+.boxmax {
+	width: 98%;
+	border: 1px solid #e0e0e0;
+	padding: 8px 1%;
+}
+
+.boxarea {
+	width: 98%;
+	height: 110px;
+	border: 1px solid #e0e0e0;
+	padding: 8px 1%;
+}
+
+.smtBtn {
+	background-color: #fff;
+	line-height: 110%;
+	padding: 12px 14px;
+	border: 1px solid #d9d9d9;
+	cursor: pointer;	
+	-webkit-transition: all 0.4s;
+	-moz-transition: all 0.4s;
+	transition: all 0.4s;
+}
+
+.smtBtn:hover {
+	border: 1px solid #fa8ea3;
+	color: #aaa;
+}
+
+.mw_wp_form_preview .preNone {
+	display: none;
+}
+
+.exTxt {
+	color: #999;
+}
+
+.error {
+	background-color: #ffdddd;
+	margin: 4px 0px 8px 0px;
+	padding: 2px 10px;
+}
+
+.notes {
+	font-size: 90%;
+	color: #fa8ea3;
+}
+
+/* ----- サイト内検索 ----- */
+
+.searchBox {
+	padding: 40px 0px 20px 0px;
+}
+
+.searchBox select {
+	margin: 0px 20px 20px 0px;
+	padding: 10px 10px;
+	border: 1px solid #999;
+}
+
+/* ----- ページング -----*/
+
+.pager{
+	text-align: center;
+	padding: 35px 0px;
+}
+a.page-numbers,
+.pager .current{
+	background: rgba(0,0,0,0.02);
+	line-height: 240%;
+	text-decoration: none;
+	color: #666;
+	border: solid 1px rgba(0,0,0,0.1);
+	border-radius: 5px;
+	padding: 5px 8px;
+	margin: 0 2px;
+}
+.pager .current{
+	background-color: #fa8ea3;
+	font-weight: bold;
+	color: rgba(255,255,255,1);
+}
+
+/* ----- 検索 -----*/
+
+#searchform {
+	padding: 10px 0px 20px 0px;
+}
+
+#searchform #s {
+	width: 600px;
+	height: 38px;
+	line-height: 100%;
+	vertical-align: middle;
+	padding: 0px 10px;
+	border: 1px solid #ccc;
+}
+
+#searchsubmit {
+	background: url(../img/ico_search.png) no-repeat center center;
+	background-color: #fa8ea3;
+	width: 39px;
+	height: 39px;
+	vertical-align: middle;
+	border-style: none;
+	cursor: pointer;
+}
+
+/* ----- Wordpress Popular Posts ----- */
+
+.rankLi {
+	counter-reset: item;
+}
+
+.rankLi li .footnewItem {
+	position: relative;
+}
+
+.rankLi li .footnewItem:before {
+	content: counter(item, decimal);
+	counter-increment: item;
+	position: absolute;
+	top: 0px;
+	left: 0px;
+	z-index: 9999;
+	background-color: #fa8ea3;
+	font-size: 75%;
+	line-height: 1;
+	color: #fff;
+	margin: 1px;
+	padding: 4px 6px;
+}
+
+/* ===== ----- フッター ----- ===== */
+
+.bnNrpreAreaBg {
+	background-color: #efefef;
+	padding: 60px 0px;
+	border-bottom: 1px solid #ddd;
+	box-shadow: 0px 5px 4px 0px rgba(0,0,0,0.1) inset;
+}
+
+
+.spView.animateSp {
+	display: none;
+	width: 0px;
+	height: 0px;
+}
+
+.bnSide {
+	max-width: 1100px;
+	margin: 0px auto -10px auto;
+	padding: 0px 10%;
+	z-index: 100;
+}
+
+.bnSide li {
+	display: block;
+	float: left;
+	width: 47%;
+	padding-right: 3%;
+}
+
+.bnSide li:nth-child(even) {
+	padding-right: 0;
+	padding-left: 3%;
+}
+
+.bnSide li a {
+	display: block;
+	position: relative;
+	z-index: 100;
+}
+
+.bnSide li .logo {
+	position: absolute;
+	top: 28%;
+	left: 8%;
+	z-index: 101;
+}
+
+.bnSide li:nth-child(even) .logo {
+	top: 31%;
+	left: 5%;
+/*	top: 28%;
+	left: 5%; 今回のみ */
+}
+
+.bnSide li .logo img {
+	width: 250px;
+	height: auto;
+}
+
+/* 今回のみ */
+.bnSide li:nth-child(even) .logo img {
+	width: 210px;
+	height: auto;
+}
+
+@media screen and (max-width: 1200px) {
+
+/* 今回のみ */
+.bnSide li:nth-child(even) .logo {
+	top: 32%;
+}
+
+.bnSide li .logo img {
+	width: 210px;
+	height: auto;
+}
+
+/* 今回のみ */
+.bnSide li:nth-child(even) .logo img {
+	width: 190px;
+	height: auto;
+}
+
+}
+
+.bnSide li img {
+	max-width: 100%;
+	height: auto;
+}
+
+.bnSide li img.sd {
+	border: 1px solid #cfcfcf;
+	box-shadow: 0px 5px 3px -2px rgba(0,0,0,0.1);
+}
+
+.bnSide li:nth-child(even) img.sd {
+	border: 1px solid #cfcfcf;
+}
+
+
+.bnNrpreArea {
+	max-width: 1100px;
+	margin: 0px auto -32px auto;
+	padding: 0px 10%;
+	z-index: 100;
+}
+
+.bnNrpreArea .logo img {
+	width: 250px;
+	height: auto;
+}
+
+@media screen and (max-width: 1200px) {
+
+.bnNrpreArea .logo img {
+	width: 210px;
+	height: auto;
+}
+
+}
+
+.bxslider2 {
+	position: relative;
+	z-index: 100;
+}
+
+.bnNrpreArea .slide img {
+	margin-bottom:6px;
+}
+
+.bnNrpreArea .slide img.sd {
+	box-shadow: 0px 5px 3px -2px rgba(0,0,0,0.1);
+}
+
+.bnNrpreArea .logo {
+	position: absolute;
+	top: 28%;
+	left: 8%;
+	z-index: 101;
+}
+
+.bxslider2 .slide {
+	position: relative;
+}
+
+.bxslider2 .slide a {
+	display: block;
+	color: #111;
+}
+
+.bxslider2 .slide .bxTxt {
+	position: absolute;
+	top: 30%;
+	right: 68px;
+	-webkit-transition: all 1.5s;
+	-moz-transition: all 1.5s;
+	transition: all 1.5s;
+	opacity: 0;
+}
+
+.bxslider2 .slide .bxTxt .txt {
+	font-size: 110%;
+	font-family: "游明朝", YuMincho, "ヒラギノ明朝 ProN W3", "Hiragino Mincho ProN", "Sawarabi Mincho", "HG明朝E", "ＭＳ Ｐ明朝", "ＭＳ 明朝", serif;
+	line-height:180%;
+	word-spacing: -2px;
+}
+
+@media screen and (max-width: 1200px) {
+
+.bxslider2 .slide .bxTxt .txt {
+	font-size: 95%;
+}
+
+}
+
+.bx-wrapper {
+	background-color: #efefef;
+}
+
+.sjjLink {
+	font-size: 70%;
+	text-align: center;
+	margin-top: 30px;
+}
+
+.sjjLink a {
+	text-decoration: none;
+	color: #fff;
+}
+
+.snsArea {
+	text-align: center;
+	padding-top: 28px;
+}
+
+.snsArea li {
+	display: inline-block;
+	padding: 0px 3px;
+}
+
+.snsArea li img {
+	vertical-align: top;
+}
+
+.footH1area {
+	background-color: #fff;
+}
+
+.footH1area h1 {
+	font-size: 70%;
+	font-weight: normal;
+	padding: 6px 0px;
+}
+
+.footArea {
+	width: 100%;
+	background-color: #3d3d3d;
+	color: #fff;
+	padding: 70px 0px 30px 0px;
+}
+
+.footItem {
+	float: left;
+	width: 30%;
+	font-size: 90%;
+	padding-left: 5%;
+}
+
+.footItem:first-child {
+	padding-left: 0px;
+}
+
+.footItem h3 {
+	position: relative;
+	font-family: 'Lato', 'Gill Sans Light', sans-serif;
+	font-size: 90%;
+	margin-bottom: 30px;
+	padding-bottom: 15px;
+	border-bottom: 1px solid #999;
+}
+
+.footItem h3 span {
+	position: absolute;
+	bottom: 0px;
+	display: block;
+	width: 100px;
+	border-bottom: 3px solid #fa8ea3;
+}
+
+.footItem .footNewLi .footnewItem {
+	display: table;
+	width: 100%;
+	margin-bottom: 10px;
+	padding-bottom: 10px;
+	border-bottom: 1px solid #666;
+}
+
+.footItem .footNewLi .footnewItem a {
+	position: relative;
+	display: block;
+	text-decoration: none;
+	color: #fff;
+	transition: all 0.6s;
+}
+
+.footItem .footNewLi .footnewItem p {
+	display: table-cell;
+	vertical-align: middle;
+}
+
+.footItem .footNewLi .footnewItem p.itemImg {
+	width: 130px;
+}
+
+.footItem .footNewLi .footnewItem p.itemImg img {
+	width: 120px;
+	height: auto;
+	vertical-align: top;
+}
+
+.footItem .footCateLi {
+	width: 100%;
+	margin-bottom: 10px;
+	padding-bottom: 10px;
+}
+
+.footItem .footCateLi a {
+	position: relative;
+	display: block;
+	text-decoration: none;
+	color: #fff;
+	margin-bottom: 10px;
+	padding-bottom: 10px;
+	border-bottom: 1px solid #666;
+	transition: all 0.6s;
+}
+
+.footItem .footCateLi a span {
+	position: absolute;
+	top: 2px;
+	right: 30px;
+	display: block;
+	background-color: #999;
+	width: 20px;
+	height: 20px;
+	font-size: 70%;
+	text-align: center;
+	line-height: 20px;
+	color: #222;
+	border-radius: 50%;
+	-webkit-border-radius: 50%;
+	-moz-border-radius: 50%;
+}
+
+.footItem .footNewLi .footnewItem a::after,
+.footItem .footCateLi a::after {
+	position: absolute;
+	bottom: 0.3em;
+	left: 0px;
+	content: '';
+	width: 100%;
+	height: 1px;
+	background-color: #ccc;
+	opacity: 0;
+	transition: all 0.6s;
+}
+.footItem .footNewLi .footnewItem a:hover::after,
+.footItem .footCateLi a:hover::after {
+	bottom: 0px;
+	opacity: 1.0;
+}
+
+.footItem .footNewLi .footnewItem a::after {
+	bottom: -0.3em;
+}
+.footItem .footNewLi .footnewItem a:hover::after {
+	bottom: -10px;
+}
+
+.footArea .wp-tag-cloud li {
+	float: left;
+	margin: 3px 8px 3px 0px;
+}
+
+.footArea .wp-tag-cloud li a {
+	position: relative;
+	display: block;
+	height: 23px;
+	font-size: 85%;
+	text-decoration: none;
+	color: #fff;
+	white-space: nowrap;
+	padding: 0px 4px;
+	border: 1px solid #fff;
+	-webkit-transition: all 0.4s;
+	-moz-transition: all 0.4s;
+	transition: all 0.4s;
+}
+
+.footArea .wp-tag-cloud li a:before {
+	position: relative;
+	top: 1px;
+	font-family: 'icomoon' !important;
+	content: "\e935";
+	padding-right: 2px;
+}
+
+.footArea .wp-tag-cloud li a:hover {
+	background-color: #fff;
+	color: #333;
+}
+
+
+.footArea .footMenu {
+	font-size: 75%;
+	text-align: center;
+	margin-top: 20px;
+	padding: 10px 0px;
+	border-top: 1px solid #666;
+	border-bottom: 1px solid #666;
+}
+
+.footArea .footMenu .footMenuLi {
+	display: inline-block;
+	text-align: center;
+}
+
+.footArea .footMenu .footMenuLi li {
+	display: inline-block;
+	white-space: nowrap;
+	padding: 5px 5px 5px 0px;
+}
+
+.footArea .footMenu .footMenuLi li:after {
+	content: "‐";
+	color: #ccc;
+	padding-left: 10px;
+}
+
+.footArea .footMenu .footMenuLi li:last-child:after {
+	content: "";
+	padding-left: 0px;
+}
+
+.footArea .footMenu .footMenuLi li a {
+	text-decoration: none;
+	color: #fff;
+}
+
+#copyright {
+	font-size: 65%;
+	text-align: center;
+	padding-top: 25px;
+}
+
+
+/* 追加ページ用のCSS */
+
+.renewsetting_te{
+	padding-bottom: 40px;
+}
+
+.renewsetting_pd{
+	padding-top: 0;
+	padding-bottom: 120px;
+}
+
+.sp__only{
+	display: none;
+}
+
+.flexItem{
+	display: flex;
+	align-items: center;
+}
+
+.flexItem.reverse{
+	flex-direction: row-reverse;
+}
+
+.flexItem.reverse > .storyTxt{
+	padding-left: 0;
+	padding-right: 10%;
+}
+
+.flexItem.full{
+	flex-wrap:wrap;
+	flex-direction: column-reverse;
+}
+
+.flexItem.full > *{
+	padding: 0;
+	width: 100%;
+}
+
+.flexItem.full > .storyTxt{
+	padding-bottom: 40px;
+}
+
+.flexItem > .storyTxt,
+.flexItem > .storyPh{
+	display: block;
+}
+
+.pr20{
+	padding-right: 20px;
+}
+
+.flexItem.full.column{
+	flex-direction:column;
+}
+
+.storyPh.pb40{
+	padding-bottom: 40px;
+}
+
+.optionBox_tl h4{
+	font-family: 'Lusitana', "游明朝", YuMincho, "ヒラギノ明朝 ProN W3", "Hiragino Mincho ProN", "Sawarabi Mincho", "HG明朝E", "ＭＳ Ｐ明朝", "ＭＳ 明朝", serif;
+	color: #333;
+	font-weight: normal;
+}
+
+.optionBox_tl{
+	padding-bottom: 20px;
+}
+
+.optionFlex{
+	display: flex;
+	width: 100%;
+}
+
+.exContenir h3{
+	padding-bottom: 30px;
+}
+
+.exContenir{
+	padding-bottom: 70px;
+}
+
+.optionBox.addpd{
+	padding-bottom: 90px;
+}
+
+p.pt{
+	padding-top: 60px;
+}
+
+.flexItem.full > .storyTxt.option{
+	padding-bottom: 0;
+}
+
+.flex02{
+	width: 63.4%;
+}
+
+.flex01{
+	width: 26.6%;
+}
+
+.headArea .menuArea ul li > ul > li.disabled a{
+	pointer-events: none;
+}
