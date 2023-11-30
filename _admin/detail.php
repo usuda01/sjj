@@ -280,6 +280,10 @@ for($i=0; $i<=1; $i++){
 ?>
 </select></td>
 </tr>
+<tr>
+<th>来店予約URL</th>
+<td><input type="text" class="txtBox" name="reserve_url" value="<?= $db_array2['reserve_url'] ?>" /></td>
+</tr>
 </table>
 </div><!-- end detailLt -->
 

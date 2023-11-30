@@ -143,6 +143,10 @@
 	width: 5%;
 }
 
+.listTb th.celReserveUrl {
+	width: 6%;
+}
+
 .listTb th.celMana,
 .listTb th.celStat {
 	width: 7%;
