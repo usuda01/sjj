@@ -23,10 +23,14 @@ $dbpass = "toba0123";
 
 //データベース（本番）
 
-$sv = "127.0.0.1:3317";
-$dbname = "sjj-co-jp07";
-$dbuser = "sjj-co-jp07";
-$dbpass = "7tb8TiP@Nw3";
+// $sv = "127.0.0.1:3317";
+// $dbname = "sjj-co-jp07";
+// $dbuser = "sjj-co-jp07";
+// $dbpass = "7tb8TiP@Nw3";
+$sv = "127.0.0.1:3306";
+$dbname = "w8785455439661_sjj-co-jp07_d57";
+$dbuser = "w8785455439661_sjj-co-jp07_u57";
+$dbpass = 'Ne&in_cn7zmc';
 
 
 //データベース
