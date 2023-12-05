@@ -1012,19 +1012,25 @@ p.listTtl.detail:before {
 	color: #111;
 }
 
-/* ここに記述 */
-.shopData li.name .shopReserve {
-	display: flex;
-	align-items: center;
+.shopData li.name .shopReservePc {
+	width: 130px;
 }
 
-.shopData li.name .shopReserve .ReserveBtn {
+.shopData li.name .shopReservePc .ReserveBtnPc {
   display: block;
+	text-align: center;
 	text-decoration: none;
-	font-size: 115%;
-	padding: 10px;
+	font-size: 100%;
+	background: #fa8ea3;
+	color: white;
+	border-radius: 5px;
+	padding: 5px 0;
+	margin-top: 13px;
 }
 
+.shopData .shopReserveSp {
+  display: none;
+}
 
 .shopData .shopNon {
 	background-color: #666;

@@ -855,6 +855,27 @@ p.listTtl.detail:before {
 	color: #111;
 }
 
+.shopData li.name .shopReservePc {
+	display: none;
+}
+
+.shopData .shopReserveSp {
+  display: block;
+	width: 100%;
+  font-size: 85%;
+}
+
+.shopData .shopReserveSp .ReserveBtnSp {
+  display: block;
+  text-align: center;
+  text-decoration: none;
+  background: #fa8ea3;
+  color: white;
+  border-radius: 5px;
+  padding: 19px 0;
+  margin-top: 10px;
+}
+
 .shopData .shopNon {
 	background-color: #666;
 	width: 15px;
