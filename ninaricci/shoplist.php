@@ -450,10 +450,20 @@ while($db_array = mysqli_fetch_array($result, MYSQLI_ASSOC)){
 <span class="shopName"><?= $db_array['shopname'] ?></span><br>
 <?= $db_array['pref'] ?><?= $db_array['address1'] ?><?= $db_array['address2'] ?><br>
 <?= $db_array['tel'] ?><?php if($db_array['url']): ?>　<a href="<?= $db_array['url'] ?>" target="_blank">WEB</a><?php endif; ?><br>
+<?php if($db_array['reserve_url']): ?>
+	<div class="shopReservePc">
+		<a href="<?= $db_array['reserve_url'] ?>" class="ReserveBtnPc" target="_blank">来店予約する</a>
+	</div>
+<?php endif; ?>
 </li>
 <li><span class="shopCateSp">取り扱い商品：&nbsp;<?php if($db_array['jewelry']): ?>JEWELRY&nbsp;<?php endif; ?></span><span class="shopCatePc"><?php if($db_array['jewelry']): ?><span class="shopMaru"></span><?php else: ?><hr class="shopNon"><?php endif; ?></span></li>
 <li><span class="shopCateSp"><?php if($db_array['wedding']): ?>WEDDING&nbsp;<?php endif; ?></span><span class="shopCatePc"><?php if($db_array['wedding']): ?><span class="shopMaru"></span><?php else: ?><hr class="shopNon"><?php endif; ?></span></li>
 <li><span class="shopCateSp"><?php if($db_array['engagement']): ?>ENGAGEMENT&nbsp;<?php endif; ?></span><span class="shopCatePc"><?php if($db_array['engagement']): ?><span class="shopMaru"></span><?php else: ?><hr class="shopNon"><?php endif; ?></span></li>
+<?php if($db_array['reserve_url']): ?>
+	<li class="shopReserveSp">
+		<a href="<?= $db_array['reserve_url'] ?>" class="ReserveBtnSp" target="_blank">来店予約する</a>
+	</li>
+<?php endif; ?>
 </ul>
 
 
