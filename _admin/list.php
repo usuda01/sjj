@@ -364,6 +364,7 @@ if($pageNum < ceil($shopNum / $viewVal)){
 <th>W</th>
 <th>E</th>
 <th class="celUrl">URL</th>
+<th class="celReserveUrl">来店予約URL</th>
 <th class="celStat">ST</th>
 </tr>
 
@@ -394,6 +395,7 @@ if($db_array['shopname'] == ""){
 <td><?= $serviceView[$db_array['wedding']] ?></td>
 <td><?= $serviceView[$db_array['engagement']] ?></td>
 <td><?php if($db_array['url'] != ""){ ?><a href="<?= $db_array['url'] ?>" target="_blank">W</a><?php } ?></td>
+<td><?php if($db_array['reserve_url'] != ""){ ?><a href="<?= $db_array['reserve_url'] ?>" target="_blank">link</a><?php } ?></td>
 <td><a href="listchg.php?id=<?= $db_array['id'] ?>&mode=open"><?= $open_view[$db_array['viewstatus']] ?></a></td>
 </tr>
 
