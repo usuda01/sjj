@@ -1,0 +1,361 @@
+@charset "UTF-8";
+
+
+/* ----- リンク定義 ----- */
+
+a:link{color: #0099cc;}
+a:visited{color: #CB77CB;}
+a:active{color: #CB77CB;}
+a:hover{text-decoration: none;}
+
+/* ----- タグ定義 ----- */
+
+body {
+	font-family: 'Century Gothic', 'Noto Sans Japanese', "ヒラギノ角ゴ Pro W3", "Hiragino Kaku Gothic Pro", "メイリオ", Meiryo, "ＭＳ Ｐゴシック", "MS P Gothic", sans-serif;
+	color: #666;
+	letter-spacing: 1px;
+	margin: 0px;
+	padding: 0px
+}
+
+p, li, dt, dd {
+	font-size: 95%;
+	line-height: 170%;
+}
+
+p, form, ul, ol, li, dl, dt, dd, td, th, h1, h2, h3, h4 {
+	margin: 0px;
+	padding: 0px;
+}
+
+ul {
+	list-style-type: none;
+}
+
+label {
+	cursor: pointer;
+}
+
+input {
+	color: #555555;
+}
+
+img {
+	border: none;
+}
+
+/* ----- 全体 ----- */
+
+.clear {
+	width: 0px;
+	height: 0px;
+	clear: both;
+	margin: 0px;
+	padding: 0px;
+}
+
+.clearfix:after {
+	content: "";
+	display: block;
+	clear: both;
+	height: 0px;
+	margin: 0px;
+	padding: 0px;
+}
+
+.sizeFull {
+	width: 100%;
+}
+
+.fl {
+	float: left;
+}
+
+.fr {
+	float: right;
+}
+
+.allt {
+	text-align: left;
+}
+
+.alct {
+	text-align: center;
+}
+
+.alrt {
+	text-align: right;
+}
+
+.nmlTxt {
+	font-weight: normal;
+}
+
+div.wakuYel {
+	background-color: #FCF9E9;
+	border: 1px solid #EBE0A5;
+	padding: 10px 16px;
+}
+
+div.wakuBlu {
+	background-color: #EBF4FA;
+	border: 1px solid #C4DFF3;
+	padding: 10px;
+}
+
+div.wakuRed {
+	background-color: #FFF1F1;
+	border: 1px solid #F3BBBB;
+	padding: 10px;
+}
+
+div.wakuGre {
+	background-color: #f1f9df;
+	border: 1px solid #cedeaa;
+	padding: 10px;
+}
+
+.grayBg {
+	background-color: #f4f4f4;
+	padding: 40px 0px;
+}
+
+/* ----- 文字装飾 ----- */
+
+.smlTxt {
+	font-size: 80%;
+}
+
+.smlerTxt {
+	font-size: 75%;
+}
+
+.smlestTxt {
+	font-size: 70%;
+}
+
+.bigTxt {
+	font-size: 115%;
+}
+
+.biggerTxt {
+	font-size: 120%;
+}
+
+.biggestTxt {
+	font-size: 125%;
+}
+
+.colGra {
+	color: #888888;
+}
+
+.colRed {
+	color: #cc0000;
+}
+
+.colBlue {
+	color: #4BAAE6;
+}
+
+.colBlue2 {
+	color: #2244aa;
+}
+
+.colOra {
+	color: #E68614;
+}
+
+.colGree {
+	color: #71af10;
+}
+
+/* ----- リンク ----- */
+
+.link01 {
+	background: url(../img/ico_link01.png) no-repeat 0px 4px;
+	padding: 0px 0px 0px 18px;
+}
+
+.link02 {
+	background: url(../img/ico_link02.png) no-repeat 0px 4px;
+	padding: 0px 0px 0px 18px;
+}
+
+/* ----- list ----- */
+
+.itemLi {
+	max-width: 1220px;
+	margin: 0px auto;
+}
+
+.itemLi:first-of-type {
+	padding-top: 18px;
+}
+
+.itemLi.bridalTop,
+.itemLi.shoplist {
+	max-width: 900px;
+	margin: 0px auto;
+}
+
+.itemLi li {
+	position: relative;
+	float: left;
+	background-color: #fff;
+
+	text-align: center;
+	margin: 30px 2%;
+	box-shadow: 0px 0px 4px 1px rgba(150,150,150,0.4);
+}
+
+.itemLi.bridalTop li,
+.itemLi.shoplist li {
+	width: 46%;
+	text-align: center;
+	margin: 30px 2%;
+}
+
+.itemLi li a {
+	display: block;
+	text-decoration: none;
+	color: #444;
+	padding: 0px 0px 40px 0px;
+	-webkit-transition: all 0.4s;
+	-moz-transition: all 0.4s;
+	transition: all 0.4s;
+}
+
+
+.itemLi li .ph,
+.similarLi li .ph {
+	overflow: hidden;
+	z-index: 1;
+}
+
+.itemLi li .ph img,
+.similarLi li .ph img {
+	z-index: 1;
+	-moz-transition: -moz-transform 0.8s ease-out;
+	-webkit-transition: -webkit-transform 0.8s ease-out;
+	-o-transition: -o-transform 0.8s ease-out;
+	-ms-transition: -ms-transform 0.8s ease-out;
+	transition: transform 0.8s ease-out;
+}
+
+.itemLi li a:hover img,
+.similarLi li a:hover img {
+	z-index: 1;
+	-webkit-transform: scale(1.1);
+	-moz-transform: scale(1.1);
+	-o-transform: scale(1.1);
+	-ms-transform: scale(1.1);
+	transform: scale(1.1);
+}
+
+.itemLi li .newTtl,
+.similarLi li .newTtl {
+	position: absolute;
+	top: 0px;
+	left: 0px;
+	z-index: 5000;
+	display: inline-block;
+	background-color: #f79195;
+	font-size: 75%;
+	color: #fff;
+	padding: 1px 8px;
+}
+
+.itemLi li .ph img,
+.slideItem .thumb-item img,
+.slideItem .thumb-item-nav img {
+	width: 100%;
+	height: auto;
+}
+
+.slideItem .thumb-item-nav img {
+	cursor: pointer;
+}
+
+.itemLi li h2 {
+	font-family: 'theano_didotregular', 'Didot LT std', serif;
+	font-size: 110%;
+	font-weight: normal;
+	padding: 10px 0px 74px 0px;
+}
+
+.itemLi.bridalTop li h2 {
+	padding: 10px 0px 79px 0px;
+}
+
+.itemLi li a .detailBtn {
+	position: absolute;
+	left: 50%;
+	bottom: 30px;
+	-webkit-transform: translate(-50%, 0%);
+	-moz-transform: translate(-50%, 0%);
+	-ms-transform: translate(-50%, 0%);
+	-o-transform: translate(-50%, 0%);
+	transform: translate(-50%, 0%);
+	display: inline-block;
+	background-color: #fff;
+	font-size: 70%;
+	color: #888;
+	padding: 5px 10px;
+	border: 1px solid #ddd;
+	-webkit-transition: all 0.4s;
+	-moz-transition: all 0.4s;
+	transition: all 0.4s;
+}
+
+.itemLi li a:hover .detailBtn {
+	border: 1px solid #fa8ea3;
+	color: #aaa;
+}
+
+
+/* ----- detail ----- */
+
+.detailArea .itemLi li {
+	float: none;
+	width: 80%;
+	margin: 60px auto;
+}
+
+.detailArea .itemLi li:first-child {
+	margin: 20px auto 60px auto;
+}
+
+.detailArea .itemLi li h2 {
+	font-size: 200%;
+	font-weight: normal;
+	padding: 0px 0px 5px 0px;
+}
+
+.detailArea .itemLi li .capTxt {
+	font-size: 70%;
+	padding: 0px 0px 15px 0px;
+}
+
+.detailArea .itemLi li .detailTxt {
+	font-size: 80%;
+	padding: 0px 0px 30px 0px;
+}
+
+/* ----- SHOP LIST ----- */
+
+.itemLi.shoplist li a {
+	padding: 140px 0px 170px 0px;
+}
+
+.itemLi.shoplist li h2 {
+	font-family: 'Century Gothic', 'Noto Sans Japanese', "ヒラギノ角ゴ Pro W3", "Hiragino Kaku Gothic Pro", "メイリオ", Meiryo, "ＭＳ Ｐゴシック", "MS P Gothic", sans-serif;
+	font-size: 230%;
+	font-weight: normal;
+	color: #666;
+	padding: 10px 0px 25px 0px;
+}
+
+.itemLi li a .detailBtn {
+	bottom: 40px;
+}
